@@ -1,4 +1,5 @@
-With this repository I try to combine the best of the work of others and putting in my own effort to impove and then verify this with multiple data providers...and adapt where possible. This is ongoing work, but I would not call this a development project
+This repository tries to impove on previous repo's, verify this with multiple data providers and adapt where possible. 
+This is ongoing work and as it has proven results, not calling this a development project
 
 
 
