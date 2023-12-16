@@ -1,4 +1,4 @@
-With this repository I try to combine the best of the work of others and putting in my own effort to impove and then verify this with multiple data providers. This is still (dec. 2023) ongoing work but I would not call this a development project
+With this repository I try to combine the best of the work of others and putting in my own effort to impove and then verify this with multiple data providers...and adapt where possible. This is ongoing work, but I would not call this a development project
 
 
 
