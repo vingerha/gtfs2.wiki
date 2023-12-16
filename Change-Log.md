@@ -1,4 +1,4 @@
-*This only show the most important changes, not every release is represented*
+**This only show the most important changes, not every release is represented**
 
 v0.2.0, enhancements
 - split out Trains to avoid having to use all start/stop ID, by selecting connecting cities (manual entry)
