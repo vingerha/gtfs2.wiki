@@ -28,4 +28,4 @@ Sources working / tested (per Dec 2023):
 - Palmbus Cannes (France), static and realtime and vehicle positions and alerts
 
 Sources with issues:
-- Switzerland-wide, static has too many options for start/end stops, route_type only provided as non-basic
+- Switzerland-wide, some work but ... static has too many options for start/end stops, route_type only provided as non-basic
