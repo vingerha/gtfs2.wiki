@@ -14,7 +14,7 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 * A service to update the GTFS static datasource, e.g. for calling the service via automation
 * translations: English and French
 
-Sources tested (per Dec 2023):
+Sources working / tested (per Dec 2023):
 - Zou 06 (France), static and realtime
 - Metz (France), static
 - Orleans (France), static and realtime
@@ -26,3 +26,6 @@ Sources tested (per Dec 2023):
 - Bay Area SanFrancisco (USA), static only, realtime fails as using deviating format in their url (aspx)
 - Netherlands, buses, trains and subways, static and real time and alerts
 - Palmbus Cannes (France), static and realtime and vehicle positions and alerts
+
+Sources with issues:
+- Switzerland-wide, static has too many options for start/end stops, route_type only provided as non-basic
