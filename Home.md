@@ -2,6 +2,16 @@ This repository aims to create enties for [Home Assistant](https://www.home-assi
 It combines and impoves on work of others and verifies this with multiple data providers ... and adapts where possible. 
 This is ongoing work but has proven working results
 
+* configuration via the GUI, no configuration.yaml needed
+* Uses a route to further select start/end stops
+* Shows next 10 departures on the same stretch start/end , including alternative transport lines if applicable
+* allows to load/update/delete datasources in gtfs2 folder from the GUI
+* Option to add gtfs realtime source/url
+* Option to add gtfs realtime vehicle location source/url, generates geojson file which can be used for tracking vehicle on map card
+* Option to add gtfs realtime alerts source/url
+* A service to update the GTFS static datasource, e.g. for calling the service via automation
+* translations: English and French
+
 Sources tested (per Dec 2023):
 - Zou 06 (France), static and realtime
 - Metz (France), static
