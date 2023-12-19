@@ -28,4 +28,4 @@ Sources working / tested (per Dec 2023):
 - Palmbus Cannes (France), static and realtime and vehicle positions and alerts
 
 Sources with issues:
-- Switzerland-wide, some work but ... static has too many options for start/end stops, route_type only provided as non-basic
+- Switzerland-wide, works partially. Static data direction not always working (try reverse direction). Trains route_type not matching basic gtfs value, will be fixed over time
