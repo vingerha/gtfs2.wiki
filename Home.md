@@ -16,9 +16,20 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 
 Sources working / tested (per Dec 2023):
 
-| Provider | Static | RT Trip | RT Vehicle Pos. | RT Alerts |
-| --- | --- | --- | --- | --- |
-| Zou | link | link | link | link |
+| Provider | Type | Static | RT Trip | RT Vehicle Pos. | RT Alerts |
+| --- | --- | --- | --- | --- | --- |
+| Zou 06 | region | link | link | link | link |
+| PalmBus Cannes | City | link | link | link | link |
+| Metz | City | link | link | link | link |
+| Orleans | City | link | link | link | link |
+| Brussels | City | link | link | link | link |
+| Vilnius | City | link | link | link | link |
+| San Fransisco Bay | City | link | link | link | link |
+| Germany | Country | link | link | link | link |
+| Sweden | Country | link | link | link | link |
+| Finland | Country | link | link | link | link |
+| Netherlands | Country | link | link | link | link |
+
 
 - Zou 06 (France), static and realtime
 - Metz (France), static
