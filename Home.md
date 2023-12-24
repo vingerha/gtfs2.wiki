@@ -15,6 +15,18 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 * translations: English and French
 
 Sources working / tested (per Dec 2023):
+{| class="wikitable"
+|+ Caption text
+|-
+! Header text !! Header text !! Header text
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|}
+
 - Zou 06 (France), static and realtime
 - Metz (France), static
 - Orleans (France), static and realtime
