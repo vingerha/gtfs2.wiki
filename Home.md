@@ -35,6 +35,7 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 | Switzerland | Country | B, T, R |  x | x | | | [link](https://opentransportdata.swiss/en/group) |
 
 *Types: B(us) T(ram), R(ail), M(etro)
+The datasource may cover other types as cable cars, gondola, ferries, etc. but not verified working (by me)
 
 Challenges (see also [wiki](https://github.com/vingerha/gtfs2/wiki/6.-Issues-&-challenges):
 - Some providers show to have realtime but are not in gtfs protobuf format (e.g. Brussels, San Fransiso BA)
