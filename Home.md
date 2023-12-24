@@ -14,7 +14,7 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 * A service to update the GTFS static datasource, e.g. for calling the service via automation
 * translations: English and French
 
-Sources working / tested (per Dec 2023):
+## Sources working / tested (per Dec 2023) ##
 
 **_Note: links may change over time, please report if missing/erroneous_**
 
