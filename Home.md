@@ -16,8 +16,6 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 
 Sources working / tested (per Dec 2023):
 {| class="wikitable"
-|+ Caption text
-|-
 ! Header text !! Header text !! Header text
 |-
 | Example || Example || Example
