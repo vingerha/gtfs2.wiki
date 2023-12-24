@@ -16,9 +16,9 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 
 Sources working / tested (per Dec 2023):
 
-| Provider | Geo | Type* | Static | RT Trip | RT Vehicle Pos. | RT Alerts |
-| --- | --- | --- | --- | --- | --- | --- |
-| Zou 06 | region | B | link | link | link | link |
+| Provider | Geo | Type* | Static | RT Trip | RT Vehicle Pos. | RT Alerts | Link |
+| --- | --- | --- | --- | --- | --- | --- |  --- |
+| Zou 06 | region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)|
 | PalmBus Cannes | City | B | link | link | link | link |
 | Metz | City | B | link | link | link | link |
 | Orleans | B |  City | link | link | link | link |
