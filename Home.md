@@ -28,23 +28,11 @@ Sources working / tested (per Dec 2023):
 | TER France | Country | R | x | x | | | [link](https://transport.data.gouv.fr/datasets/horaires-des-lignes-ter-sncf) |
 | Germany | Country, Region, Local | B, T, R, M | x | x |  | | [link](https://gtfs.de/en/feeds/) |
 | Sweden | Country | B | x | x | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-sweden/) |
-| Finland | Country | B | link | link | link | link |
+| Finland | Country | B | x| x | | | [link](https://www.hsl.fi/en/hsl/open-data) |
 | Netherlands | B, T, R, M | Country | link | link | link | link |
+| Switzerland | B, T, R | Country | link | link | link | link |
 
 *Types: B(us) T(ram), R(ail), M(etro)
-
-
-- Zou 06 (France), static and realtime
-- Metz (France), static
-- Orleans (France), static and realtime
-- Brussels (Belgium), static
-- Vilnius (Letland), static
-- Germany (trains), static and realtime
-- Sweden (buses), static
-- Finland (buses), static and real time
-- Bay Area SanFrancisco (USA), static only, realtime fails as using deviating format in their url (aspx)
-- Netherlands, buses, trains and subways, static and real time and alerts
-- Palmbus Cannes (France), static and realtime and vehicle positions and alerts
 
 Sources with issues:
 - Switzerland-wide, works partially. Static data direction not always working (try reverse direction). Trains route_type not matching basic gtfs value, will be fixed over time
