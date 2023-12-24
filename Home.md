@@ -39,4 +39,4 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 Challenges (see also [wiki](https://github.com/vingerha/gtfs2/wiki/6.-Issues-&-challenges):
 - Some providers show to have realtime but are not in gtfs protobuf format (e.g. Brussels, San Fransiso BA)
 - Multiple stop_id for the same stop, depending on vehicle(type) or even line (CH, NL), meaning that one has to configre multiple times.
-- Realtime data may be provided along a route/trip but **not all stops are always covered**
+- Realtime data may be provided along a route/trip but not all stops are always covered
