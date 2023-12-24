@@ -21,7 +21,7 @@ Sources working / tested (per Dec 2023):
 | Zou 06 | region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)|
 | PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) |
 | Metz | City | B | x | |  | | [link](https://transport.data.gouv.fr/datasets/fichiers-gtfs-eurometropole-de-metz) |
-| Orleans | B |  City | x |  |  | | link |
+| Orleans | B |  City | x | x |  | | [link](https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-reseau-tao-orleans-metropole-1) |
 | Brussels | City | B | link | link | link | link |
 | Vilnius | City | B | link | link | link | link |
 | San Fransisco Bay | B, T | City | link | link | link | link |
