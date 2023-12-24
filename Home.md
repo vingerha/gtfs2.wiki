@@ -21,18 +21,19 @@ Sources working / tested (per Dec 2023):
 | Zou 06 | region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)|
 | PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) |
 | Metz | City | B | x | |  | | [link](https://transport.data.gouv.fr/datasets/fichiers-gtfs-eurometropole-de-metz) |
-| Orleans | B |  City | x | x |  | | [link](https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-reseau-tao-orleans-metropole-1) |
+| Orleans | B |  City | x | x | | | [link](https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-reseau-tao-orleans-metropole-1) |
 | Brussels | City | B | x | | | | [link](https://data.stib-mivb.be/pages/home/) | 
-| Vilnius | City | B | x | || | [link](https://www.transit.land/feeds/f-u99z-s%C4%AEsusisiekimopaslaugos) |
-| San Fransisco Bay | B, T | City | x | ||  | [link](https://www.bart.gov/schedules/developers/gtfs) |
+| Vilnius | City | B | x | | | | [link](https://www.transit.land/feeds/f-u99z-s%C4%AEsusisiekimopaslaugos) |
+| San Fransisco Bay | B, T | City | x | | | | [link](https://www.bart.gov/schedules/developers/gtfs) |
 | TER France | Country | R | x | x | | | [link](https://transport.data.gouv.fr/datasets/horaires-des-lignes-ter-sncf) |
-| Germany | Country, Region, Local | B, T, R, M | x | x |  | | [link](https://gtfs.de/en/feeds/) |
+| Germany | Country, Region, Local | B, T, R, M | x | x | | | [link](https://gtfs.de/en/feeds/) |
 | Sweden | Country | B | x | x | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-sweden/) |
 | Finland | Country | B | x| x | | | [link](https://www.hsl.fi/en/hsl/open-data) |
 | Netherlands | B, T, R, M | Country | x | x | x | x | [link](https://gtfs.ovapi.nl/nl/) |
-| Switzerland | B, T, R | Country | x | x | | [link](https://opentransportdata.swiss/en/group) |
+| Switzerland | B, T, R | Country | x | x | | | [link](https://opentransportdata.swiss/en/group) |
 
 *Types: B(us) T(ram), R(ail), M(etro)
 
 Challenges (see also [wiki](https://github.com/vingerha/gtfs2/wiki/6.-Issues-&-challenges):
-- Switzerland-wide, works partially. Static data direction not always working (try reverse direction). Trains route_type not matching basic gtfs value, will be fixed over time
+- Some providers provide realtime but not in gtfs protobuf format (e.g. Brussels, San Fransiso BA)
+- Multiple stop_id for the same stop, depening on vehicle(type) or even line (CH, NL)
