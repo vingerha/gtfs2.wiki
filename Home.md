@@ -30,9 +30,9 @@ Sources working / tested (per Dec 2023):
 | Sweden | Country | B | x | x | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-sweden/) |
 | Finland | Country | B | x| x | | | [link](https://www.hsl.fi/en/hsl/open-data) |
 | Netherlands | B, T, R, M | Country | x | x | x | x | [link](https://gtfs.ovapi.nl/nl/) |
-| Switzerland | B, T, R | Country | link | link | link | link |
+| Switzerland | B, T, R | Country | x | x | | [link](https://opentransportdata.swiss/en/group) |
 
 *Types: B(us) T(ram), R(ail), M(etro)
 
-Sources with issues:
+Challenges (see also [wiki](https://github.com/vingerha/gtfs2/wiki/6.-Issues-&-challenges):
 - Switzerland-wide, works partially. Static data direction not always working (try reverse direction). Trains route_type not matching basic gtfs value, will be fixed over time
