@@ -16,7 +16,7 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 
 Sources working / tested (per Dec 2023):
 
-**_Note: links may change over time, I donot verify them myself_**
+**_Note: links may change over time, please report if missing/erroneous_**
 
 | Provider | Geo | Type* | Static | RT Trip | RT Vehicle Pos. | RT Alerts | Link |
 | --- | --- | --- | :---: |:---: | :---: | :---: |  --- |
