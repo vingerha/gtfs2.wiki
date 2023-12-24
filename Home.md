@@ -29,7 +29,7 @@ Sources working / tested (per Dec 2023):
 | Germany | Country, Region, Local | B, T, R, M | x | x |  | | [link](https://gtfs.de/en/feeds/) |
 | Sweden | Country | B | x | x | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-sweden/) |
 | Finland | Country | B | x| x | | | [link](https://www.hsl.fi/en/hsl/open-data) |
-| Netherlands | B, T, R, M | Country | link | link | link | link |
+| Netherlands | B, T, R, M | Country | x | x | x | x | [link](https://gtfs.ovapi.nl/nl/) |
 | Switzerland | B, T, R | Country | link | link | link | link |
 
 *Types: B(us) T(ram), R(ail), M(etro)
