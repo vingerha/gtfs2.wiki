@@ -26,7 +26,7 @@ Sources working / tested (per Dec 2023):
 | Vilnius | City | B | x | || | [link](https://www.transit.land/feeds/f-u99z-s%C4%AEsusisiekimopaslaugos) |
 | San Fransisco Bay | B, T | City | x | ||  | [link](https://www.bart.gov/schedules/developers/gtfs) |
 | TER France | Country | R | x | x | | | [link](https://transport.data.gouv.fr/datasets/horaires-des-lignes-ter-sncf) |
-| Germany | Country | B, T, R, M | link | link | link | link |
+| Germany | Country, Region, Local | B, T, R, M | x | x |  | | [link](https://gtfs.de/en/feeds/) |
 | Sweden | Country | B | link | link | link | link |
 | Finland | Country | B | link | link | link | link |
 | Netherlands | B, T, R, M | Country | link | link | link | link |
