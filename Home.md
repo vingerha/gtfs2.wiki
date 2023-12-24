@@ -35,5 +35,5 @@ Sources working / tested (per Dec 2023):
 *Types: B(us) T(ram), R(ail), M(etro)
 
 Challenges (see also [wiki](https://github.com/vingerha/gtfs2/wiki/6.-Issues-&-challenges):
-- Some providers provide realtime but not in gtfs protobuf format (e.g. Brussels, San Fransiso BA)
+- Some providers show to have realtime but are not in gtfs protobuf format (e.g. Brussels, San Fransiso BA)
 - Multiple stop_id for the same stop, depening on vehicle(type) or even line (CH, NL)
