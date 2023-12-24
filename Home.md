@@ -16,17 +16,8 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 
 Sources working / tested (per Dec 2023):
 
-{| class="wikitable" style="margin:auto"
-|+ Texte de la légende
-|-
-! Texte de l’en-tête !! Texte de l’en-tête !! Texte de l’en-tête
-|-
-| Exemple || Exemple || Exemple
-|-
-| Exemple || Exemple || Exemple
-|-
-| Exemple || Exemple || Exemple
-|}
+| Provider | Static | RT Trip | RT Vehicle Pos. | RT Alerts |
+| Zou | link | link | link | link |
 
 - Zou 06 (France), static and realtime
 - Metz (France), static
