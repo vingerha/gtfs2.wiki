@@ -17,7 +17,7 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 Sources working / tested (per Dec 2023):
 
 | Provider | Geo | Type* | Static | RT Trip | RT Vehicle Pos. | RT Alerts | Link |
-| --- | --- | --- | --- | --- | --- | --- |  --- |
+| --- | --- | --- | :---: |:---: | :---: | :---: |  --- |
 | Zou 06 | region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)|
 | PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) |
 | Metz | City | B | x | |  | | [link](https://transport.data.gouv.fr/datasets/fichiers-gtfs-eurometropole-de-metz) |
