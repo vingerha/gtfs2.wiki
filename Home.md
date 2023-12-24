@@ -16,16 +16,16 @@ With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6
 
 Sources working / tested (per Dec 2023):
 
-{| class="wikitable"
-|+ Caption text
+{| class="wikitable" style="margin:auto"
+|+ Texte de la légende
 |-
-! Header text !! Header text !! Header text
+! Texte de l’en-tête !! Texte de l’en-tête !! Texte de l’en-tête
 |-
-| Example || Example || Example
+| Exemple || Exemple || Exemple
 |-
-| Example || Example || Example
+| Exemple || Exemple || Exemple
 |-
-| Example || Example || Example
+| Exemple || Exemple || Exemple
 |}
 
 - Zou 06 (France), static and realtime
