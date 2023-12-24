@@ -23,8 +23,8 @@ Sources working / tested (per Dec 2023):
 | Metz | City | B | x | |  | | [link](https://transport.data.gouv.fr/datasets/fichiers-gtfs-eurometropole-de-metz) |
 | Orleans | B |  City | x | x |  | | [link](https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-reseau-tao-orleans-metropole-1) |
 | Brussels | City | B | x | | | | [link](https://data.stib-mivb.be/pages/home/) | 
-| Vilnius | City | B | link | link | link | link |
-| San Fransisco Bay | B, T | City | link | link | link | link |
+| Vilnius | City | B | x | || | [link](https://www.transit.land/feeds/f-u99z-s%C4%AEsusisiekimopaslaugos) |
+| San Fransisco Bay | B, T | City | x | ||  | [link](https://www.bart.gov/schedules/developers/gtfs) |
 | TER France | Country | R | link | link | link | link |
 | Germany | Country | B, T, R, M | link | link | link | link |
 | Sweden | Country | B | link | link | link | link |
