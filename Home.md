@@ -2,7 +2,7 @@ This repository aims to create enties for [Home Assistant](https://www.home-assi
 It combines and impoves on work of others and verifies this with multiple data providers ... and adapts where possible. 
 This is ongoing work but has proven working results
 
-With issues, first check this [section](https://github.com/vingerha/gtfs2/wiki/6.-Issues-&-challenges)
+With any issues, please **first check this** [section](https://github.com/vingerha/gtfs2/wiki/6.-Issues-&-challenges)
 
 * configuration via the GUI, no configuration.yaml needed
 * Uses a route to further select start/end stops
