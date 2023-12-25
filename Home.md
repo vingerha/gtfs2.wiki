@@ -18,10 +18,10 @@ With any issues, please **first check this** [section](https://github.com/vinger
 
 **_Note: links may change over time, please report if missing/erroneous_**
 
-| Provider | Geo-covering | Type* | Static | RT Trip | RT Vehicle Pos. | RT Alerts | Link |
-| --- | --- | --- | :---: |:---: | :---: | :---: |  --- |
+| Provider | Geo-covering | Type* | Static | RT Trip | RT Vehicle Pos. | RT Alerts | Link | Comment |
+| --- | --- | --- | :---: |:---: | :---: | :---: |  --- | --- |
 | Zou 06 | Region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)|
-| PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) |
+| PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) | Infrequent issues with feed_into.txt
 | Metz | City | B | x | |  | | [link](https://transport.data.gouv.fr/datasets/fichiers-gtfs-eurometropole-de-metz) |
 | Orleans | City | B |  x | x | | | [link](https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-reseau-tao-orleans-metropole-1) |
 | Brussels | City | B | x | | | | [link](https://data.stib-mivb.be/pages/home/) | 
