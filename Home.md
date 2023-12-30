@@ -2,12 +2,6 @@ This repository aims to create enties for [Home Assistant](https://www.home-assi
 It combines and impoves on work of others and verifies this with multiple data providers ... and adapts where possible. 
 This is ongoing work but has proven working results
 
-![image](https://github.com/vingerha/gtfs2/assets/44190435/f663cd39-6e51-4db0-9be6-fa4fc4769052) 
-![image](https://github.com/vingerha/gtfs2/assets/44190435/f53a0c74-ee0a-4d8f-9478-58fe1bd529c0)![image](https://github.com/vingerha/gtfs2/assets/44190435/a326f032-7b0a-4843-a065-7c1daae7c071)
-
-
-With any issues, please **first check this** [section](https://github.com/vingerha/gtfs2/wiki/6.-Issues-&-challenges)
-
 * configuration via the GUI, no configuration.yaml needed
 * Uses a route to further select start/end stops
 * Shows next 10 departures on the same stretch start/end , including alternative transport lines if applicable
@@ -15,8 +9,13 @@ With any issues, please **first check this** [section](https://github.com/vinger
 * Option to add gtfs realtime source/url
 * Option to add gtfs realtime vehicle location source/url, generates geojson file, e/g/ for tracking a vehicle on map card
 * Option to add gtfs realtime alerts source/url
+* Allow to add sensors tracking departures of stops around 'you'
 * A service to update the GTFS static datasource, e.g. for calling the service via automation
+* A service to add/update GTFS realtime locally, e.g. to reduce multiple calls for the same data externally
 * translations: English and French
+
+![image](https://github.com/vingerha/gtfs2/assets/44190435/f663cd39-6e51-4db0-9be6-fa4fc4769052) 
+![image](https://github.com/vingerha/gtfs2/assets/44190435/f53a0c74-ee0a-4d8f-9478-58fe1bd529c0)![image]
 
 ## Sources working / tested (per Dec 2023) ##
 
