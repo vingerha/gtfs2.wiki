@@ -2,6 +2,10 @@ This repository aims to create enties for [Home Assistant](https://www.home-assi
 It combines and impoves on work of others and verifies this with multiple data providers ... and adapts where possible. 
 This is ongoing work but has proven working results
 
+![image](https://github.com/vingerha/gtfs2/assets/44190435/f663cd39-6e51-4db0-9be6-fa4fc4769052) 
+![image](https://github.com/vingerha/gtfs2/assets/44190435/f53a0c74-ee0a-4d8f-9478-58fe1bd529c0)
+
+
 With any issues, please **first check this** [section](https://github.com/vingerha/gtfs2/wiki/6.-Issues-&-challenges)
 
 * configuration via the GUI, no configuration.yaml needed
