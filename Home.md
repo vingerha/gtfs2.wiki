@@ -36,7 +36,7 @@ This is ongoing work but has proven working results
 | Finland | Country | B | x| x | | | [link](https://www.hsl.fi/en/hsl/open-data) |
 | Netherlands | Country | B, T, R, M  | x | x | x | x | [link](https://gtfs.ovapi.nl/nl/) |
 | Switzerland | Country | B, T, R |  x | x | | | [link](https://opentransportdata.swiss/en/group) |
-| NSW (greater Sydney area) | t.b.d.  | x | | | | |  [link](https://opendata.transport.nsw.gov.au/dataset/d1f68d4f-b778-44df-9823-cf2fa922e47f/resource/67974f14-01bf-47b7-bfa5-c7f2f8a950ca/download/full_greater_sydney_gtfs_static_0.zip) |
+| NSW (greater Sydney area) | Region  | t.b.d. | x | | | |  [link](https://opendata.transport.nsw.gov.au/dataset/d1f68d4f-b778-44df-9823-cf2fa922e47f/resource/67974f14-01bf-47b7-bfa5-c7f2f8a950ca/download/full_greater_sydney_gtfs_static_0.zip) |
 
 *Types: B(us) T(ram), R(ail), M(etro)
 The datasource may cover other types as cable cars, gondola, ferries, etc. but not verified working (by me)
