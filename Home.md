@@ -40,6 +40,7 @@ This is ongoing work but has proven working results
 | NSW (greater Sydney area) | Region  | B, T, R, S, F | x | | | |  [link](https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs) | 1 | | 2023-12 |
 
 *Types: B(us) T(ram), R(ail), S(ubway), F(erry)
+
 **Indicative extration duration of the static/zip file in hours
 The datasource may cover other types as cable cars, gondola, ferries, etc. but not verified working (by me)
 
