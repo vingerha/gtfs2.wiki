@@ -40,7 +40,7 @@ This is ongoing work but has proven working results
 | NSW (greater Sydney area) | Region  | t.b.d. | x | | | |  [link](https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs) | 0.5 |
 
 *Types: B(us) T(ram), R(ail), M(etro)
-**Indicative extration duration in hours
+**Indicative extration duration of the static/zip file in hours
 The datasource may cover other types as cable cars, gondola, ferries, etc. but not verified working (by me)
 
 Challenges (see also [wiki](https://github.com/vingerha/gtfs2/wiki/6.-Issues,-challenges-&-workarounds):
