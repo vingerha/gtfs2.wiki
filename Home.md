@@ -43,7 +43,7 @@ This is ongoing work but has proven working results
 **Indicative extration duration of the static/zip file in hours
 The datasource may cover other types as cable cars, gondola, ferries, etc. but not verified working (by me)
 
-Challenges (see also [wiki](https://github.com/vingerha/gtfs2/wiki/6.-Issues,-challenges-&-workarounds):
+Challenges (see also [docu](https://github.com/vingerha/gtfs2/wiki/6.-Issues,-challenges-&-workarounds) ):
 - Some providers show to have realtime but are not in gtfs protobuf format (e.g. Brussels, San Fransiso BA)
 - Multiple stop_id for the same stop, depending on vehicle(type) or even line (CH, NL), meaning that one has to configre multiple times.
 - Realtime data may be provided along a route/trip but not all stops are always covered
