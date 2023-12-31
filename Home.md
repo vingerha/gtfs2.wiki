@@ -17,7 +17,7 @@ This is ongoing work but has proven working results
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/f663cd39-6e51-4db0-9be6-fa4fc4769052) 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/f53a0c74-ee0a-4d8f-9478-58fe1bd529c0)![image]
 
-## Sources working / tested (per Dec 2023) ##
+## Sources working / tested ##
 
 **_Note: links may change over time, please report if missing/erroneous_**
 
