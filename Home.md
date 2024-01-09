@@ -21,7 +21,7 @@ This is ongoing work but has proven working results
 
 **_Note: links may change over time, please report if missing/erroneous_**
 
-| Provider | Geo-covering | Type* | Static | RT Trip | RT Vehicle Pos. | RT Alerts | Link | extract** | Comment | Tested |
+| Provider | Geo-covering | Type* | Static | RT Trip | RT Vehicle Pos. | RT Alerts | Link | extract** | Comment | Tested*** |
 | --- | --- | --- | :---: |:---: | :---: | :---: |  --- | --- | --- | :---: |
 | Zou 06 | Region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)| 0.25 | | 2023-12 |
 | PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) | 0.5 | Infrequent issues with feed_into.txt | 2023-12 |
@@ -45,6 +45,8 @@ This is ongoing work but has proven working results
 The datasource may cover other types as cable cars, gondola, stairs, taxi, etc. but not verified working (by me)
 
 **Indicative extraction duration of the static/zip file in hours
+
+*** Year month of initial testing with the release/version at that time. These are not part of any regression testing with new releases.
 
 
 
