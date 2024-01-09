@@ -39,7 +39,7 @@ This is ongoing work but has proven working results
 | Switzerland | Country | B, T, R |  x | x | | | [link](https://opentransportdata.swiss/en/group) | 3 | | 2023-12 |
 | NSW (greater Sydney area) | Region  | B, T, R, S, F | x | | | |  [link](https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs) | 1 | | 2023-12 |
 | Hungary (Volan) | Country  | B | x | | | |  [link](https://www.volanbusz.hu/hu/menetrendek/gtfs) | ? | | 2024-01 |
-| Budapest BKK | City  | B, T | x | x | x | x |  [link](https://opendata.bkk.hu/data-sources) | ? | RT not confirmed (yet)| 2024-01 |
+| Budapest BKK | City  | B, T | x | x | x | x |  [link](https://opendata.bkk.hu/data-sources) | 0.75 | RT not confirmed (yet)| 2024-01 |
 
 *Types: B(us) T(ram), R(ail), S(ubway), F(erry)
 The datasource may cover other types as cable cars, gondola, stairs, taxi, etc. but not verified working (by me)
