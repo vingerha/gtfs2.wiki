@@ -23,8 +23,8 @@ This is ongoing work but has proven working results
 
 | Provider | Geo-covering | Type* | Static | RT Trip | RT Vehicle Pos. | RT Alerts | Link | extract** | Comment | Tested*** |
 | --- | --- | --- | :---: |:---: | :---: | :---: |  --- | --- | --- | :---: |
-| Zou 06 | Region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)| 0.25 | | 2023-12 |
-| PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) | 0.5 | Infrequent issues with feed_into.txt | 2023-12 |
+| Zou 06 | Region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)| 0.25 | | 2024-01 |
+| PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) | 0.5 | Infrequent issues with feed_into.txt | 2024-01 |
 | Metz | City | B | x | |  | | [link](https://transport.data.gouv.fr/datasets/fichiers-gtfs-eurometropole-de-metz) | 0.25 | | 2023-12 |
 | Orleans | City | B |  x | x | | | [link](https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-reseau-tao-orleans-metropole-1) | 0.25 | |2023-12 |
 | Bibus Brest | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-des-bus-et-tramways-circulant-sur-le-territoire-de-brest-metropole) | 0.1 | | 2023-12 |
@@ -35,7 +35,7 @@ This is ongoing work but has proven working results
 | Germany | Country, Region, Local | B, T, R, S | x | x | | | [link](https://gtfs.de/en/feeds/) | 0.5 - 2.5 | | 2023-12 |
 | Sweden | Country | B | x | x | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-sweden/) | 1 | | 2023-12 |
 | Finland | Country | B | x| x | | | [link](https://www.hsl.fi/en/hsl/open-data) | 2 | | 2023-12 |
-| Netherlands | Country | B, T, R, S  | x | x | x | x | [link](https://gtfs.ovapi.nl/nl/) | 2.5 | | 2023-12 |
+| Netherlands | Country | B, T, R, S  | x | x | x | x | [link](https://gtfs.ovapi.nl/nl/) | 2.5 | | 2024-01 |
 | Switzerland | Country | B, T, R |  x | x | | | [link](https://opentransportdata.swiss/en/group) | 3 | | 2023-12 |
 | NSW (greater Sydney area) | Region  | B, T, R, S, F | x | | | |  [link](https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs) | 1 | | 2023-12 |
 | Hungary (Volan) | Country  | B | x | | | |  [link](https://www.volanbusz.hu/hu/menetrendek/gtfs) | 0.3 | | 2024-01 |
@@ -46,7 +46,7 @@ The datasource may cover other types as cable cars, gondola, stairs, taxi, etc. 
 
 **Indicative extraction duration of the static/zip file in hours
 
-*** Year month of initial testing with the release/version at that time. These are not part of any regression testing with new releases.
+*** Year month of initial testing with the release/version at that time. These are not part of any planned regression testing with new releases. The onces I use myself will show updates of course
 
 
 
