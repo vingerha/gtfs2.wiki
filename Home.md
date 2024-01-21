@@ -41,7 +41,7 @@ This is ongoing work but has proven working results
 | Hungary (Volan) | Country  | B | x | | | |  [link](https://www.volanbusz.hu/hu/menetrendek/gtfs) | 0.3 | | 2024-01 |
 | Budapest BKK | City  | B, T | x | x | x | x |  [link](https://opendata.bkk.hu/data-sources) | 0.75 | RT not confirmed (yet)| 2024-01 |
 | London | City  | B | x |  |  |  |  [link](https://data.bus-data.dft.gov.uk/timetable/download/) | 0.75 | | 2024-01 |
-| UK | Country  | B | - | - | - | - | [link](https://data.bus-data.dft.gov.uk/timetable/download/) |  | zip too large to handle | 2024-01 |
+| UK | Country  | B | - | - | - | - | [link](https://data.bus-data.dft.gov.uk/timetable/download/) | - | zip too large to handle | 2024-01 |
 
 *Types: B(us) T(ram), R(ail), S(ubway), F(erry)
 The datasource may cover other types as cable cars, gondola, stairs, taxi, etc. but not verified working (by me)
