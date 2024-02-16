@@ -44,6 +44,7 @@ This is ongoing work but has proven working results
 | Budapest BKK | City  | B, T | x | x | x | x |  [link](https://opendata.bkk.hu/data-sources) | 0.75 | RT not confirmed (yet)| 2024-01 |
 | London | City  | B | x |  |  |  |  [link](https://data.bus-data.dft.gov.uk/timetable/download/) | 2.5 | | 2024-01 |
 | UK | Country  | B | - | - | - | - | [link](https://data.bus-data.dft.gov.uk/timetable/download/) | - | zip too large to handle | 2024-01 |
+| Krakow | City  | B, T | x | x | x | x |  [link](https://gtfs.ztp.krakow.pl/) | 0.2 | for T(rams) issue with feed_info.txt in zip, remove it | 2024-02 |
 
 *Types: B(us) T(ram), R(ail), S(ubway), F(erry)
 The datasource may cover other types as cable cars, gondola, stairs, taxi, etc. but not verified working (by me)
