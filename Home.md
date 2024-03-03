@@ -52,6 +52,8 @@ This is ongoing work but has proven working results
 | Bizkaia | Region | B | x | x | x | ? | [link](https://baliabideak.bizkaia.eus/Bizkaibus/) | 0.1 | | 2024-02 |
 | Zagreb | City | B, T | x | | | | [link](https://www.zet.hr/odredbe/datoteke-u-gtfs-formatu/669) | 0.4 | | 2024-02 |
 | EastYorkshire | Region | B | x | | | | [link](https://www.eastyorkshirebuses.co.uk/open-data) | 0.3 | | 2024-03 |
+| Austria Vienna | City | B, T | x | | | | [link](https://www.data.gv.at/katalog/dataset/wiener-linien-fahrplandaten-gtfs-wien) | 0.3 | | 2024-03 |
+| Autria ÖBB | Country | R | x | | | | [link](https://data.oebb.at/de/datensaetze) | 0.3 | | 2024-03 |
 
 *Types: B(us) T(ram), R(ail), S(ubway), F(erry)
 The datasource may cover other types as cable cars, gondola, stairs, taxi, etc. but not verified working (by me)
