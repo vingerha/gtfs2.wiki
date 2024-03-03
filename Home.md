@@ -34,7 +34,7 @@ This is ongoing work but has proven working results
 | Wallonia | Region | B | x | | | | [link](https://opendata.tec-wl.be/Current%20GTFS/) | 1 | | 2024-02 |
 | Vilnius | City | B | x | | | | [link](https://www.transit.land/feeds/f-u99z-s%C4%AEsusisiekimopaslaugos) |0.5 | | 2023-12 |
 | San Fransisco Bay | City  | B, T | x | | | | [link](https://www.bart.gov/schedules/developers/gtfs) |0.5 | | 2023-12 |
-| TER France | Country | R | x | x | | | [link](https://transport.data.gouv.fr/datasets/horaires-des-lignes-ter-sncf) | 0.5 | | 2023-12 |
+| TER France | Country | R | x | x | | | [link](https://transport.data.gouv.fr/datasets/horaires-des-lignes-ter-sncf) | 0.5 | | 2024-03 |
 | Germany | Country, Region, Local | B, T, R, S | x | x | | | [link](https://gtfs.de/en/feeds/) | 0.5 - 2.5 | | 2023-12 |
 | Sweden | Country | B | x | x | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-sweden/) | 1 | | 2023-12 |
 | Finland | Country | B | x| x | | | [link](https://www.hsl.fi/en/hsl/open-data) | 2 | | 2023-12 |
