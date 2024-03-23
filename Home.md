@@ -9,7 +9,7 @@ This is ongoing work but has proven working results
 * Option to add gtfs realtime source/url
 * Option to add gtfs realtime vehicle location source/url, generates geojson file, e/g/ for tracking a vehicle on map card
 * Option to add gtfs realtime alerts source/url
-* Allow to add sensors tracking departures of stops around 'you'
+* Add sensors tracking departures of stops around 'you' (zone or person), also with realtime data
 * A service to update the GTFS static datasource, e.g. for calling the service via automation
 * A service to add/update GTFS realtime locally, e.g. to reduce multiple calls for the same data externally
 * translations: English and French
