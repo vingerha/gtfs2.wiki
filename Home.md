@@ -12,7 +12,7 @@ This is ongoing work but has proven working results
 * Add sensors tracking departures of stops around 'you' (zone or person), also with realtime data
 * A service to update the GTFS static datasource, e.g. for calling the service via automation
 * A service to add/update GTFS realtime locally, e.g. to reduce multiple calls for the same data externally
-* translations: English, French, German
+* translations: English, French, German, Spanish
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/f663cd39-6e51-4db0-9be6-fa4fc4769052) 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/f53a0c74-ee0a-4d8f-9478-58fe1bd529c0)![image]
