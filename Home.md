@@ -40,7 +40,8 @@ An interesting site is [GTFS.pro](https://gtfs.pro/) who also have 'improved' da
 | TEC Wallonia | Region | B | x | | | | [link](https://opendata.tec-wl.be/Current%20GTFS/) | 1 | | 2024-02 |
 | Vilnius | City | B | x | | | | [link](https://www.transit.land/feeds/f-u99z-s%C4%AEsusisiekimopaslaugos) |0.5 | | 2023-12 |
 | Germany | Country, Region, Local | B, T, R, S | x | x | | | [link](https://gtfs.de/en/feeds/) | 0.5 - 2.5 | | 2023-12 |
-| Sweden | Country | B | x | x | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-sweden/) | 1 | | 2023-12 |
+| Sweden | Country | B | x | x | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-sweden/) | 1 | use API key in url to get zip | 2023-12 |
+| Skånetrafiken | Regional | B, T, R | x | ? | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-regional/) | 0.2 | use API key in url to get zip | 2024-04 |
 | Finland | Country | B | x| x | | | [link](https://www.hsl.fi/en/hsl/open-data) | 2 | | 2023-12 |
 | Netherlands | Country | B, T, R, S  | x | x | x | x | [link](https://gtfs.ovapi.nl/nl/) | 2.5 | | 2024-01 |
 | Switzerland | Country | B, T, R |  x | x | | | [link](https://gtfs.geops.ch/) | 3 | | 2023-12 |
