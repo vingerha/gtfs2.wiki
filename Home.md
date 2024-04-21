@@ -18,8 +18,8 @@ This is ongoing work but has proven working results
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/f53a0c74-ee0a-4d8f-9478-58fe1bd529c0)![image]
 
 ## Sources
-There are often multiple sources covering the same transport provider or geographical area. I have not (yet) identified 'why' but I have seen issues between them as inconsistent data, lack of updates, etc. 
-An interesting site is `[GTFS.pro](https://gtfs.pro/)` who also have 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking.
+There are often multiple sources covering the same transport provider or geographical area. The background for that is unclear but there are known issues between them as inconsistent data, lack of updates, etc. 
+An interesting site is [GTFS.pro](https://gtfs.pro/) who also have 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking.
 
 **Sources working/tested with GTFS2**
 
