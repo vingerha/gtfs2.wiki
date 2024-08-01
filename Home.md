@@ -27,9 +27,7 @@ Interesting sites with multiple references are:
 **_Note: verify the individual datasources as neither of them have proven to be complete nor always correct (I found gtfs.pro the better till now)_**
 
 
-**Sources working/tested with GTFS2**
-
-**_Note: links may change over time, please report if missing/erroneous_**
+**Sources working/tested with GTFS2** **_(links may change over time, please report if missing/erroneous)_**
 
 | Provider | Geo-covering | Type* | Static | RT Trip | RT Veh. Pos. | RT Alert | Link | extract ** | Comment | Tested*** |
 | --- | --- | --- | :---: |:---: | :---: | :---: |  --- | --- | --- | :---: |
