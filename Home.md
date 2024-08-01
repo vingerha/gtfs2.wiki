@@ -19,7 +19,11 @@ This is ongoing work but has proven working results
 
 ## Sources
 There are often multiple sources covering the same transport provider or geographical area. The background for that is unclear but there are known issues between them as inconsistent data, lack of updates, etc. 
-An interesting site is [GTFS.pro](https://gtfs.pro/) who also have 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking.
+
+Interesting sites with multiple references are:
+- [GTFS.pro](https://gtfs.pro/) who also have 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking.
+- [Mobility Database](https://mobilitydatabase.org/)
+**_Note: verify the individual datasources as neither of them have proven to be complete nor always correct (I found gtfs.pro the better till now)_**
 
 **Sources working/tested with GTFS2**
 
