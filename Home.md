@@ -24,7 +24,7 @@ Interesting sites with multiple references are:
 - [Busmaps (aka GTFS.pro)](https://busmaps.com/) who also have 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking.
 - [Mobility Database](https://mobilitydatabase.org/)
 
-**_Note: verify the individual datasources as neither of them have proven to be complete nor always correct (I found gtfs.pro the better till now)_**
+**_Note: verify the individual datasources as quite a few of them have proven to be incomplete or incorrect. This is not the responsibility of the above sites, but I found busmaps/gtfs.pro providing better data till now_**
 
 
 **Sources working/tested with GTFS2** **_(links may change over time, please report if missing/erroneous)_**
