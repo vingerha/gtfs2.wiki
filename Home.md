@@ -61,6 +61,7 @@ Interesting sites with multiple references are:
 | Spokane | City  | B, T | x | x |  x | x |  [link](https://gtfsbridge.spokanetransit.com/realtime/u/mrulrich) | 0.2 | | 2024-04 |
 | New York MTA | City  | B, T, R | x | x | - | ? |  [static](https://transitfeeds.com/p/mta) and [RT](https://api.mta.info/#/landing) | ? | tested for Long Island RR only | 2024-02 |
 | San Fransisco Bay | City  | B, T | x | | | | [link](https://www.bart.gov/schedules/developers/gtfs) |0.5 | | 2023-12 |
+| Philadelhia (SEPTA) | City  | B, T, S | x | x| x | | [link](https://www3.septa.org/developer/gtfs_public.zip) and [RT](https://www3.septa.org/#/GTFS%20Data) |0.5 | zip file contains bus/subway and rail, needs manual intervention | 2024-12 |
 | Bizkaia | Region | B | x | x | x | ? | [link](https://baliabideak.bizkaia.eus/Bizkaibus/) | 0.1 | | 2024-02 |
 | Zagreb | City | B, T | x | | | | [link](https://www.zet.hr/odredbe/datoteke-u-gtfs-formatu/669) | 0.4 | | 2024-02 |
 | Austria Vienna | City | B, T | x | | | | [link](https://www.data.gv.at/katalog/dataset/wiener-linien-fahrplandaten-gtfs-wien) | 0.3 | | 2024-03 |
