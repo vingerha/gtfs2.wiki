@@ -27,7 +27,7 @@ Interesting sites with multiple references are:
 **_Note: verify the individual datasources as quite a few of them have proven to be incomplete or incorrect. This is not the responsibility of the above sites, but I found busmaps/gtfs.pro providing better data till now_**
 
 
-**Sources working/tested with GTFS2** **_(links may change over time, please report if missing/erroneous)_**
+**Sources working/tested with GTFS2, non-exhaustive** **_(links may change over time, please report if missing/erroneous)_**
 
 | Provider | Geo-covering | Type* | Static | RT Trip | RT Veh. Pos. | RT Alert | Link | extract ** | Comment | Tested*** |
 | --- | --- | --- | :---: |:---: | :---: | :---: |  --- | --- | --- | :---: |
