@@ -63,6 +63,7 @@ Interesting sites with multiple references are:
 | Austria ÖBB | Country | R | x | | | | [link](https://data.oebb.at/de/datensaetze) | 0.3 | | 2024-03 |
 | **OCEANIA** |
 | NSW (greater Sydney area) | Region  | B, T, R, S, F | x | | | |  [link](https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs) | 1 | | 2023-12 |
+| Adelaide Metro | Region  | B, T, R | x | | | |  [link](https://data.sa.gov.au/data/dataset/https-gtfs-adelaidemetro-com-au) and [RTrip](https://gtfs.adelaidemetro.com.au/v1/realtime/trip_updates)| 1 | | 2023-12 |
 | **NORTH AMERICA** |
 | Washington WMATA | City  | B, T | x | x | ? | ? |  [link](https://developer.wmata.com/) | 0.6 | for static: append api_key to static url works, although it throws an error (ignore) | 2024-02 |
 | Spokane | City  | B, T | x | x |  x | x |  [link](https://gtfsbridge.spokanetransit.com/realtime/u/mrulrich) | 0.2 | | 2024-04 |
