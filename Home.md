@@ -58,15 +58,17 @@ Interesting sites with multiple references are:
 | EastYorkshire | Region | B | x | | | | [link](https://www.eastyorkshirebuses.co.uk/open-data) | 0.3 | | 2024-03 |
 | Krakow | City  | B, T | x | x | x | x |  [link](https://gtfs.ztp.krakow.pl/) | 0.2 | for T(rams) issue with feed_info.txt in zip, use the [Service call](https://github.com/vingerha/gtfs2/wiki/4.-Service-call) | 2024-02 |
 | Dublin | City  | B | x | x | | |  [link](https://www.transportforireland.ie/transitData/Data/GTFS_Dublin_Bus.zip) | 0.3 | | 2024-02 |
+| Bizkaia | Region | B | x | x | x | ? | [link](https://baliabideak.bizkaia.eus/Bizkaibus/) | 0.1 | | 2024-02 |
+| Zagreb | City | B, T | x | | | | [link](https://www.zet.hr/odredbe/datoteke-u-gtfs-formatu/669) | 0.4 | | 2024-02 |
+| Austria Vienna | City | B, T | x | | | | [link](https://www.data.gv.at/katalog/dataset/wiener-linien-fahrplandaten-gtfs-wien) | 0.3 | | 2024-03 |
+| Austria ÖBB | Country | R | x | | | | [link](https://data.oebb.at/de/datensaetze) | 0.3 | | 2024-03 |
+| **AMERICAS** |
 | Washington WMATA | City  | B, T | x | x | ? | ? |  [link](https://developer.wmata.com/) | 0.6 | for static: append api_key to static url works, although it throws an error (ignore) | 2024-02 |
 | Spokane | City  | B, T | x | x |  x | x |  [link](https://gtfsbridge.spokanetransit.com/realtime/u/mrulrich) | 0.2 | | 2024-04 |
 | New York MTA | City  | B, T, R | x | x | - | ? |  [static](https://transitfeeds.com/p/mta) and [RT](https://api.mta.info/#/landing) | ? | tested for Long Island RR only | 2024-02 |
 | San Fransisco Bay | City  | B, T | x | | | | [link](https://www.bart.gov/schedules/developers/gtfs) |0.5 | | 2023-12 |
 | Philadelhia (SEPTA) | City  | B, T, S | x | x| x | | [link](https://www3.septa.org/developer/gtfs_public.zip) and [RT](https://www3.septa.org/#/GTFS%20Data) |0.5 | zip file contains bus/subway and rail, needs manual intervention | 2024-12 |
-| Bizkaia | Region | B | x | x | x | ? | [link](https://baliabideak.bizkaia.eus/Bizkaibus/) | 0.1 | | 2024-02 |
-| Zagreb | City | B, T | x | | | | [link](https://www.zet.hr/odredbe/datoteke-u-gtfs-formatu/669) | 0.4 | | 2024-02 |
-| Austria Vienna | City | B, T | x | | | | [link](https://www.data.gv.at/katalog/dataset/wiener-linien-fahrplandaten-gtfs-wien) | 0.3 | | 2024-03 |
-| Austria ÖBB | Country | R | x | | | | [link](https://data.oebb.at/de/datensaetze) | 0.3 | | 2024-03 |
+| Montreal | City  | B, T, S | x | x| x | | [link](http://www.stm.info/sites/default/files/gtfs/gtfs_stm.zip) and [RTrip](https://portail.developpeurs.stm.info/apihub/#/login) |0.5 |  | 2025-01 |
 
 *Types: B(us) T(ram), R(ail), S(ubway), F(erry)
 The datasource may cover other types as cable cars, gondola, stairs, taxi, etc. but not verified working (by me)
