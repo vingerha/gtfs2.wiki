@@ -40,6 +40,9 @@ Interesting sites with multiple references are:
 | Lille Ilevia | City | B, T, S | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/localisation-des-arrets-ilevia-bus-metro-et-tram-gtfs-pictogrammes-du-reseau-ilevia) | 0.5 | | 2024-01 |
 | Lyon | City | B, T | x |  |  |  | [link](https://data.grandlyon.com/portail/fr/jeux-de-donnees/horaires-theoriques-reseau-transports-commun-lyonnais/telechargements) | 0.4 | requires user/pwd so manual download of zip, use lower-case for zip-name | 2024-04 |
 | Toulon | City | B | x |  |  |  | [link](https://transport.data.gouv.fr/datasets/reseau-de-transport-urbain-de-la-metropole-toulon-provence-mediterranee/?locale=en) | 0.05 | | 2024-02 |
+| Strassbourg | City | B, T | x | - |  |  | [link](https://transport.data.gouv.fr/datasets/donnees-theoriques-gtfs-et-temps-reel-siri-lite-du-reseau-cts) | 0.1 | RT only in SIRI format | 2025-02 |
+
+
 | TER France | Country | R | x | x | | | [link](https://transport.data.gouv.fr/datasets/horaires-des-lignes-ter-sncf) | 0.5 | | 2024-03 |
 | Brussels | City | B | x | | | | [link](https://data.stib-mivb.be/pages/home/) | 0.25 | | 2023-12 |
 | TEC Wallonia | Region | B | x | | | | [link](https://opendata.tec-wl.be/Current%20GTFS/) | 1 | | 2024-02 |
