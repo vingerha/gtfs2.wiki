@@ -62,6 +62,8 @@ Interesting sites with multiple references are:
 | Zagreb | City | B, T | x | | | | [link](https://www.zet.hr/odredbe/datoteke-u-gtfs-formatu/669) | 0.4 | | 2024-02 |
 | Austria Vienna | City | B, T | x | | | | [link](https://www.data.gv.at/katalog/dataset/wiener-linien-fahrplandaten-gtfs-wien) | 0.3 | | 2024-03 |
 | Austria ÖBB | Country | R | x | | | | [link](https://data.oebb.at/de/datensaetze) | 0.3 | | 2024-03 |
+| Rome | City | B,T | x | x | | | [link](https://romamobilita.it/it/tecnologie/open-data) | 1 | | 2025-02 |
+| Turin | City | B | x | x | | | [link](http://aperto.comune.torino.it/dataset/feed-gtfs-real-time-trasporti-gtt) | 1 | | 2024-12 |
 | **OCEANIA** |
 | NSW (greater Sydney area) | Region  | B, T, R, S, F | x | | | |  [link](https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs) | 1 | | 2023-12 |
 | Adelaide Metro | Region  | B, T, R | x | | | |  [link](https://data.sa.gov.au/data/dataset/https-gtfs-adelaidemetro-com-au) and [RTrip](https://gtfs.adelaidemetro.com.au/v1/realtime/trip_updates)| 1 | | 2023-12 |
