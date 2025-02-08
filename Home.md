@@ -86,6 +86,6 @@ The datasource may cover other types as cable cars, gondola, stairs, taxi, etc. 
 
 
 Challenges (see also [docu](https://github.com/vingerha/gtfs2/wiki/6.-Issues,-challenges-&-workarounds) ):
-- Some providers show to have realtime but are not in gtfs format 'protobuf' as expected by the library in use e.g. Brussels, SanFransisco Bay, Krakow. I will not be able to build individual solutions for 'deviating' providers.
+- Some providers show to have realtime but are not in gtfs format 'protobuf' as expected by the library in use e.g. Brussels, SanFransisco Bay, Krakow. It will not be possible to build individual solutions for single/few 'deviating' providers.
 - Multiple stop_id for the same stop, depending on vehicle(type) or even line (CH, NL), meaning that one has to configre multiple times.
 - Realtime data may be provided along a route/trip but not all stops are always covered
