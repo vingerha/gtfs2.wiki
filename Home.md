@@ -21,7 +21,7 @@ This is ongoing work but has proven working results
 There are often multiple sources covering the same transport provider or geographical area. The background for that is unclear but there are known issues between them as inconsistent data, lack of updates, etc. 
 
 Interesting sites with multiple references are:
-- [Busmaps (aka GTFS.pro)](https://busmaps.com/) who also have 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking.
+- [Busmaps (aka GTFS.pro)](https://busmaps.com/en/france) who also have 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking. **Updated 2025: busmaps seems to have become more commercial and removed the visibility to the GTFS files, use the link and change the country for yours....for now (!) this works**
 - [Mobility Database](https://mobilitydatabase.org/)
 
 **_Note: verify the individual datasources as quite a few of them have proven to be incomplete or incorrect. This is not the responsibility of the above sites, but I found busmaps/gtfs.pro providing better data till now_**
