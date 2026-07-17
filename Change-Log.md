@@ -1,4 +1,6 @@
-**This only show the most important changes, not every release is represented**
+**Note:** For more up-to-data info on released versions, see the [Releases](https://github.com/vingerha/gtfs2/releases) page.
+
+This (stale) page only shows the most important changes, not every release is represented**
 
 v0.3.x, first versions after going live on HACS
 - finetuning and fixes with more real-life users providing feedback
