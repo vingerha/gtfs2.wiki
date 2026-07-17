@@ -40,7 +40,7 @@ After you click Submit, you will see this dialog:
 
 Behind the scenes, GTFS2 is importing the zip file. The import process can take a LONG time. **IMPORTANT**: You will **NOT** get any indication in the HA web UI that the import process is done. You can just close the above dialog, because the import process will run to completion behind the scenes -- or it won't, and you will need to read the logs.
 
-You can sort of monitor the import process by watching the `config/gtfs2` directory. The importer unzips the file and transforms it into an indexed .sqlite file. When the sqlite file is done, the import process is one. If you see `journal` or `wal` files next to the sqlite file, or the sqlite file is still growing, the import is not done yet.
+You can sort of monitor the import process by watching the `config/gtfs2` directory. The importer unzips the file and transforms it into an indexed .sqlite file. When the sqlite file is done, the import process is done. If you see `journal` or `wal` files next to the sqlite file, or the sqlite file is still growing in size, the import is not done yet.
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/8bc5b5cb-b011-4ac3-b85e-e63b53d14da1)
 
