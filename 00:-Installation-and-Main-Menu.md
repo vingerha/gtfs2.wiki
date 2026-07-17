@@ -20,7 +20,7 @@ Log into your Home Assistant web interface, and click on the HACS option in the 
 
 If you can't find the GTFS2 integration, You can add this repository to HACS using the "Custom repositories" feature. Click the three-vertical-dots in the upper right of HACS and choose "Custom repositories". Paste https://github.com/vingerha/gtfs2 into the Repository field, Set Type to Integration, and click Add. Then you can find the GTFS Integration in your HACS, so continue with option 1.
 
-# Adding the installed GTFS2 Integration
+# Adding the installed GTFS2 integration
 
 In the HA menu click: Settings > Devices & Services > Integrations
 
