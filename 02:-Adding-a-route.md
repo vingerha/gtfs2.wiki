@@ -28,7 +28,7 @@ Choose which imported GTFS data source you will using to create the route:
 
 There are two methods for selecting the origin and destination of the route you are configuring.
 
-Why are there two methods for selecting a route's stops? Mostly because of how trains are represented in GTFS data. A single train station often show up as multiple stops. in those cases, you would have to pick both the origin and destination stop correctly from all the stops of that single station. Picking the wrong stop within the train station would not work. That is a tedious and error-prone activity. So there's a second selection method where you enter 'city' as a start and end, and all stops will be queried by GTFS. For more info, see [the page on setting up a route for a train](https://github.com/vingerha/gtfs2/wiki/2b.-Setup-route-for-trains).
+Why are there two methods for selecting a route's stops? Mostly because of how trains are represented in GTFS data. A single train station often show up as multiple stops. in those cases, you would have to pick both the origin and destination stop correctly from all the stops of that single station. Picking the wrong stop within the train station would not work. That is a tedious and error-prone activity. So there's a second selection method where you enter 'city' as a start and end, and all stops will be queried by GTFS. For more info, see [the page on setting up a route using city names](https://github.com/vingerha/gtfs2/wiki/02b:-Adding-a-route-(using-city-method)).
 
 ## Method 1: Choose by station stops
 
