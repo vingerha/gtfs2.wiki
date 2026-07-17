@@ -33,4 +33,4 @@ When you click on GTFS, you will be prompted with the Main Menu:
 
 ## First setup
 
-When you first set up GTFS2, you begin by [adding a data source.](https://github.com/vingerha/gtfs2/wiki/1.-Initial-setup:-the-static-data-source). It's the "Setup a new data source" choice in the Main Menu.
+When you first set up GTFS2, you begin by [adding a data source.](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Static-GTFS-Data-Source). It's the "Setup a new data source" choice in the Main Menu.
