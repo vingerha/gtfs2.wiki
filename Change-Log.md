@@ -1,4 +1,6 @@
-**Note:** For more up-to-data info on released versions, see the [Releases](https://github.com/vingerha/gtfs2/releases) page.
+**Note:** For more up-to-date info on released versions, see the [Releases](https://github.com/vingerha/gtfs2/releases) page.
+
+***
 
 This (stale) page only shows the most important changes, not every release is represented.
 
