@@ -80,7 +80,8 @@ By optionally providing a time, the Action will only return departures that are 
 > [!NOTE]
 > The Action's response will only include future departures, irrespective of the time entered.
 
-> [!NOTE] The times in the Action response are in UTC.
+> [!NOTE]
+> The times in the Action response are in UTC.
 
 ![image](https://github.com/user-attachments/assets/dc29ec2a-67a6-4372-9bf7-1aac22c06638)
 
