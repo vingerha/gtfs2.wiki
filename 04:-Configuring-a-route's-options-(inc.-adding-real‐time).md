@@ -67,20 +67,18 @@ latitude: ""
 longitude: ""
 ```
 
-If **real-time vehicle positions data** has been added to the options, they will need to be setup as a geoJson sensor : [visualization](https://github.com/vingerha/gtfs2/wiki/5.-Visualizing-the-data#vehicle-positions)
+If real-time vehicle position data has been added to the options, they will need to be [setup as a geojson sensor](https://github.com/vingerha/gtfs2/wiki/06:-Visualizing-the-data#vehicle-positions).
 
+## Configuration for acquiring real-time data, format SIRI
 
-## Configuration for acquiring realtime data, format SIRI
+In almost all (known) cases, providers supply real-time data in the `protobuf` format. However, some may offer only SIRI structure (e.g. MTA New-York, SAE Strasbourg). Sadly also here there are deviations on the data-structure, data-labeling and data-content.
 
-In almost all (known) cases, providers supply realtime data in the protobuf format. However, some may offer only SIRI structure (e.g. MTA New-York, SAE Strasbourg). Sadly also here there are deviations on the data-structure, -labelling and -content.
-
-Status 20250228: initial implementation, unclear if this can be made near-generic and supported towards the future
-- covering MTA (tested) and possbly others if they use the same structure
-- applies only to start/end setup as SIRI reuqires the stop as input, tbd if this can be extended the local-stops setup
-- RT has to be acquired as a file through the [Service Call / Action](https://github.com/vingerha/gtfs2/wiki/4.-Service-call#2b-download-siri-gtfs-realtime-data) and the url to the file used as a link in the config of the entity
-- Strasbourg can be made working but (!) they only provide te token via email requests. It is assumed that this is only for dev. purposes.
-- If you have another source, please raise a [Feature Request](https://github.com/vingerha/gtfs2/issues)
-
+**Status 2025-02-28**: Initial implementation, unclear if this can be made near-generic and supported towards the future.
+- Covering MTA (tested) and possibly others if they use the same structure.
+- Applies only to start/end setup, as SIRI requires the stop as input. TBD if this can be extended the local-stops setup.
+- Real-time data has to be acquired as a file through [the related SIRI Action](https://github.com/vingerha/gtfs2/wiki/05:-Available-HA-Actions#action-2b-download-siri-gtfs-real-time-data), and the URL to the file used as a link in the config of the entity.
+- Strasbourg can be made working but (!) they only provide the API token via email requests. It is assumed that this is only for dev purposes.
+- If you have another source for SIRI real-time data, please [enter a feature request](https://github.com/vingerha/gtfs2/issues).
 
 ## Configuration for local stop departures
 After you have properly configured sensors to acquire departure times of local stops, you can further fine-tune this
