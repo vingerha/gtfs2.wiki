@@ -4,11 +4,13 @@ The supported way to install the GTFS2 integration is via [Home Assistant Commun
 
 # Installing GTFS2 using HACS
 
-**Note:** Installing GTFS2 does *not* add it as an integration or configure it. Those are steps taken *after* installing GTFS2 with HACS.
+> [!NOTE]
+> Installing GTFS2 does *not* add it as an integration or configure it. Those are steps taken *after* installing GTFS2 with HACS.
 
 ## Option 1: Find it in your installed HACS
 
-**Note:** This is the preferred and easiest option.
+> [!NOTE]
+> This is the preferred and easiest option.
 
 Log into your Home Assistant web interface, and click on the HACS option in the left menu. In the HACS search bar enter "GTFS2". You should see "GTFS2 for HomeAssistant" listed. Click `Download` and follow the instructions. You will need to restart Home Assistant.
 
