@@ -4,9 +4,11 @@ In [step 1](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Stat
 
 GTFS2 helps you define routes by letting you pick station stops from the GTFS data you imported, rather than manually entering their sometimes incrutable IDs. However, this depends on the GTFS data providers: some try to be complete and clear, while others may provide only abbreviations.
 
-**IMPORTANT:** Even though you specify a specific bus/tram/metro line when you configure a route, GTFS2 will **only use the origin and destination station stops** when making decision based on the route. The line selection in configuring a route is only an aid help you find the stops. By only using a route's origin and destination stations stops, GTFS2 can identify other means of public transport that serve the same origin station stop and destination station stop. 
+> [!IMPORTANT]
+> Even though you specify a specific bus/tram/metro line when you configure a route, GTFS2 will **only use the origin and destination station stops** when making decision based on the route. The line selection in configuring a route is only an aid help you find the stops. By only using a route's origin and destination stations stops, GTFS2 can identify other means of public transport that serve the same origin station stop and destination station stop. 
 
-**Note:** The first time you add route from an imported GTFS data source GTFS2 will add indexes to the database. This may take some time, but it's a one-time process. Adding other routes from the data source routes will be faster.
+> [!NOTE]
+> The first time you add route from an imported GTFS data source GTFS2 will add indexes to the database. This may take some time, but it's a one-time process. Adding other routes from the data source routes will be faster.
 
 # Add a route
 
@@ -20,7 +22,8 @@ Choose which imported GTFS data source you will using to create the route:
 
 <img width="541" height="287" alt="select source" src="https://github.com/user-attachments/assets/c6e8ba78-0ef8-49b5-bedf-f47f43f3d3ef" />
 
-**Note:** Don't try to proceed until the GTFS data source was fully imported. While the data is being imported the source will become visible for selection but it will not allow you to continue.
+> [!NOTE]
+> Don't try to proceed until the GTFS data source was fully imported. While the data is being imported the source will become visible for selection but it will not allow you to continue.
 
 # Choose a stop selection method
 
@@ -46,7 +49,8 @@ The second option is "Trains only, between manually entered cities". With this m
 
 Choose a line from dropdown. The dropdown's available choices are populated from the lines defines in the GTFS data source. Then pick a Direction. Depending on the GTFS provider, Outbound or Return may not be in named line, so you may need to try both Outbound and Return.
 
-**Note:** The [GTFS specification](https://gtfs.org/documentation/schedule/reference/#tripstxt) does not define what the "direction" *really* means. There is only a 0 and 1 direction, and [the only requirement is consistency](https://gtfs.org/documentation/schedule/schedule-best-practices/#tripstxt) in what each mean for that provider.
+> [!TIP]
+> The [GTFS specification](https://gtfs.org/documentation/schedule/reference/#tripstxt) does not define what the "direction" *really* means. There is only a 0 and 1 direction, and [the only requirement is consistency](https://gtfs.org/documentation/schedule/schedule-best-practices/#tripstxt) in what each mean for that provider.
 
 ## Choose the origin and destination stops
 
