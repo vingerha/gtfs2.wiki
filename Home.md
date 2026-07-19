@@ -2,13 +2,13 @@
 
 The GTFS2 project adds supports for GTFS public transit feeds (both static and real-time) to [Home Assistant](https://www.home-assistant.io/). You can use this Home Assistant integration to see when the next train or bus to your destination is departing, etc. The integration creates HA entities such as sensors for the next departure time of a trip (a start stop + end stop) that you configure. For example, you can configure a trip that represents your home-to-work commute, and add a dashboard card that displays much time you have until the next train or bus on that commute trip departs.
 
-This project combines and improves on the work of others, verifies functionality with multiple GTFS data providers. This is ongoing work but has proven to work well.
+This project combines and improves on the work of others, and verifies functionality with multiple GTFS data providers. This is ongoing work but has proven to work well.
 
 # Features
 
 * Configuration is done via the HA web UI. You do not need to edit configuration.yaml!
 * Allows loading, updating, and deleting GTFS datasources directly in the HA web UI. You can directly use the filesystem for GTFS data too, if you want to.
-* Allows adding sensors that track departures of stops around a configured location (zone or person), including using real-time data. In other words, you can create sensors whose values update as you move around, reflecting the transit options where you currently are.
+* Allows adding sensors that track departures from stops around a configured location (zone or person), including using real-time data. In other words, you can create sensors whose values update as you move around, reflecting the transit options where you currently are.
 * Has translations for English, French, German, Spanish, Portuguese
 
 ## GTFS static schedule features
@@ -20,9 +20,9 @@ This project combines and improves on the work of others, verifies functionality
 
 ## GTFS real-time features
 * Supports adding GTFS real-time sources via a URL.
-* Supports using GTFS real-time vehicle location. You can track a vehicle (train,. bus, etc.) on a dashboard map card.
+* Supports using GTFS real-time vehicle location. You can track a vehicle (train, bus, etc.) on a dashboard map card.
 * Supports adding GTFS realtime service alerts via a URL.
-* Creates a service to add/update GTFS realtime locally, e.g. to reduce multiple calls for the same data externally
+* Creates a service to add/update GTFS real-time locally, e.g. to reduce multiple calls for the same data externally
 
 # Screenshots
 
