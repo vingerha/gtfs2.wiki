@@ -1,17 +1,29 @@
-## Configuration for routes between per-selected start / end stops
-After you have set up a proper route, you can configure certain options
+After you have [added a route](https://github.com/vingerha/gtfs2/wiki/02:-Adding-a-route), you can configure some options for that route.
+
+# Configuring a route's options
+
+In the Home Assistant menu click: `Settings` > `Devices & Services` > `Integrations`, then click on the GTFS2 integration:
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/746abe35-7c2f-4c8e-ac2f-84b25c9185eb)
 
+HA will list all the routes you have created with GTFS2. Find hte route whose options you want to change, and click the Gear:
+
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/00c81ed1-4b52-4c7b-85db-106cdb43e195)
 
-- refresh frequency: choose wisely to not query the database if the frequency of your transport is low. In this case, the bus-line runs every 10 mins, so reduced it to 5
-- offset: this allows to skip certain departures if they are not within reach. Example: if you need 10 minutes to get to the stop then you may not interested in early departures as hese are not feasible
-- real-time data: allows to add realtime datasources, depending on your gtfs provider
 
-## Configuration for acquiring realtime data
+## Route options
 
-When available from the transport provider, you can extend the static data with real-time information
+There are two route options:
+
+*Data refresh interval*: This detemrinmes how often HA has GTFS update the route's sensor. Set it below the rate of departure so you don't show stale data in HA.
+
+> [!TIP] Don't set refresh interval too low, because every refresh queries the GTFS sqlite database. In this example, the bus line runs every 10 mins, so I reduced the refresh interval to 5.
+
+*Offset*: The time in minutes that GTFS2 will use to determine if a departure is to be ignored. For example, if you need 10 minutes to get to the route's configured stop then you may not interested in departures that are in 5 minutes. You can use this option to make the route's sensor not show any departes that are less than 10 minutes from departing.
+
+# Configuring a route's real-time data
+
+When available from the transport provider, you can extend the static data with real-time information, such as:
 - departures (per stop)
 - vehicle location
 - alerts
@@ -23,9 +35,10 @@ It provides tripupdates, for a departure stop without the use of an api-key
 
 
 
-_Note: alerts may prove to be flaky_
+> [!WARNING]
+> Alerts may prove to be flaky. It depends on your provider.
 
-Field content for autorizatoin via api-key's:
+Field content for authorization via api-key's:
 - API key : usually a long string
 - API key name: depends on the service provider, known key-names are:
   - Authorization , default value and covers key previsously labeled as **'api_key'**
@@ -75,16 +88,16 @@ After you have properly configured sensors to acquire departure times of local s
 
 ![image](https://github.com/user-attachments/assets/54638e22-ee6a-4f39-a023-8f2360212532)
 
-* Refresh interval (default: 15min): decrease if you use a 'person' and are frequent on the move and need (!) this new inisght. Carefully choose this as it will have an effect on performance.
+* Refresh interval (default: 15min): decrease if you use a 'person' and are frequent on the move and need (!) this new insight. Carefully choose this as it will have an effect on performance.
 * Radius (default 200m): the integration will try to find stop within an approximate (!) radius around the location of the configured 'person' or 'zone'*
-* Departure in future (detault 30min): the departures in the future from the moment of refresh, i.e. at the moment of refresh it will by default only select departures 30minutes in the future.
-* offset: this allows to skip certain departures if they are not within reach. Example: if you need 10 minutes to get to the stop then you may not interested in early departures as hese are not feasible
-* change the limit of local-stops, when setting up a radius in a densly services area, you may want to allow or prevent more stops being added. Too many stops can lead to performance issues but there is no reference as to when this occurs, use are your own risk, default 15
-* Configure realtime, here you can use a URL to the trip data to show realtime data with your individual trips 
+* Departure in future (default 30min): the departures in the future from the moment of refresh, i.e. at the moment of refresh it will by default only select departures 30minutes in the future.
+* offset: this allows to skip certain departures if they are not within reach. Example: if you need 10 minutes to get to the stop then you may not interested in early departures as these are not feasible
+* change the limit of local-stops, when setting up a radius in a densely services area, you may want to allow or prevent more stops being added. Too many stops can lead to performance issues but there is no reference as to when this occurs, use are your own risk, default 15
+* Configure real-time, here you can use a URL to the trip data to show realtime data with your individual trips 
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/de7117f4-876b-44e9-b8f0-9363e5083753)
 
-In this case, the data for realtime tripupdates refers to a local file (www/gtfs2) which is downloaded using a [service call](https://github.com/vingerha/gtfs2/wiki/4.-Service-call)
+In this case, the data for real-time trip updates refers to a local file (www/gtfs2) which is downloaded using a [service call](https://github.com/vingerha/gtfs2/wiki/4.-Service-call)
 
 *Although entities of type 'zone' have a radius, this is not (yet) taken into account, this to avoid that a large zone triggers a massive set of data to be collected
 
