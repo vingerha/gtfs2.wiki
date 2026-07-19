@@ -84,15 +84,12 @@ By optionally providing a time, the Action will only return departures that are 
 
 ![image](https://github.com/user-attachments/assets/dc29ec2a-67a6-4372-9bf7-1aac22c06638)
 
-# Action 5: Extract stops for your upcoming trips
+# Action 5: Query stops for your upcoming trips
 
-Background: if you are at a stop serving multiple transport vehicles, it may be interesting to know which trip serves what stops.
-This service call allows you to etxract that information. 
+If you are at a stop that serves multiple transport vehicles, it may be interesting to know which trip serves what stops.
+This service call allows you to query that information. 
 
-**NOTE** this is an initial version, for improvements please raise a request [here](https://github.com/vingerha/gtfs2/issues)
+> [!NOTE]
+> This Action is in early development. For improvements, please [raise a request](https://github.com/vingerha/gtfs2/issues)
 
 ![image](https://github.com/user-attachments/assets/09c01d43-f601-4937-8a0a-356aae130365)
-
-
-
-
