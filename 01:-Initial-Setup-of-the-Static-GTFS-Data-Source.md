@@ -48,4 +48,4 @@ Wait a while for the import to complete. Then you can use the imported static da
 
 # Adding a route
 
-After you've completed the import of static data, you can use the Main Menu to [set up a new route](https://github.com/vingerha/gtfs2/wiki/2.-Setup-a-new-route).
+After you've completed the import of static data, you can use the Main Menu to [add a route](https://github.com/vingerha/gtfs2/wiki/02:-Adding-a-route).
