@@ -75,7 +75,8 @@ In `Developer Tools > States` you can see the new entity:
 You should click the entity you created and examine its attributes to make sure they are what you expected.
 
 Example content of a route's sensor entity:
-```
+
+```yaml
 arrival: "2023-12-17T06:45:00+00:00"
 day: today
 first: true
