@@ -10,7 +10,7 @@ The supported way to install the GTFS2 integration is via [Home Assistant Commun
 
 **Note:** This is the preferred and easiest option.
 
-Log into your Home Assistant web interface, and click on the HACS option in the left menu. In the HACS search bar enter "GTFS2". You should see "GTFS2 for HomeAssistant listed. Click "Download" and follow the instructions. You will need to restart Home Assistant.
+Log into your Home Assistant web interface, and click on the HACS option in the left menu. In the HACS search bar enter "GTFS2". You should see "GTFS2 for HomeAssistant" listed. Click "Download" and follow the instructions. You will need to restart Home Assistant.
 
 ## Option 2: Click the big link
 
@@ -18,11 +18,11 @@ Log into your Home Assistant web interface, and click on the HACS option in the 
 
 ## Option 3: Manually add this repo to HACS
 
-If you can't find the GTFS2 integration, You can add this repository to HACS using the "Custom repositories" feature. Click the three-vertical-dots in the upper right of HACS and choose "Custom repositories". Paste https://github.com/vingerha/gtfs2 into the Repository field, Set Type to Integration, and click Add. Then you can find the GTFS Integration in your HACS, so continue with option 1.
+If you can't find the GTFS2 integration, You can add this github repository to HACS using the "Custom repositories" feature. Click the three-vertical-dots in the upper right of HACS and choose `Custom repositories`. Paste `https://github.com/vingerha/gtfs2` into the `Repository` field, Set `Type` to `Integration`, and click `Add`. Then you can find the GTFS Integration in your HACS, so continue with option 1.
 
 # Adding the installed GTFS2 integration
 
-In the HA menu click: Settings > Devices & Services > Integrations
+In the HA menu click: `Settings` > `Devices & Services` > `Integrations`
 
 Search for GTFS:
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/d3be6161-5340-492c-98fb-ec8dbf61ac6e)
@@ -33,4 +33,4 @@ When you click on GTFS, you will be prompted with the Main Menu:
 
 ## First setup
 
-When you first set up GTFS2, you begin by [adding a data source](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Static-GTFS-Data-Source). It's the "Setup a new data source" choice in the Main Menu.
+When you first set up this HA integration, you begin by [adding a data source](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Static-GTFS-Data-Source). It's the "Setup a new data source" choice in the Main Menu.
