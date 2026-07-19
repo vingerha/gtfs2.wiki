@@ -16,7 +16,8 @@ There are two route options:
 
 *Data refresh interval*: Determines how often HA updates the route's sensor. Set it below the rate of departure so you don't show stale data in HA.
 
-> [!TIP] Don't set refresh interval too low, because every refresh queries the GTFS sqlite database. In this example, the bus line runs every 10 mins, so I reduced the refresh interval to 5.
+> [!TIP]
+> Don't set refresh interval too low, because every refresh queries the GTFS sqlite database. In this example, the bus line runs every 10 mins, so I reduced the refresh interval to 5.
 
 *Offset*: The time in minutes that GTFS2 will use to determine if a departure is to be ignored. For example, if you need 10 minutes to get to the route's configured stop then you may not interested in departures that are in 5 minutes. You can use this option to make the route's sensor not show any departures that are less than 10 minutes from departing.
 
