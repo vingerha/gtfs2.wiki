@@ -1,12 +1,18 @@
-Service calls are available 
+# Overview
 
-#### 1. Download gtfs static data, e.g. to automate frequent updates.
+GTFS2 supports five Home Assistant Actions:
 
-This  will erase any files with the same name in gtfs2 folder, then download a new zip and extract
+<img width="836" height="731" alt="actions" src="https://github.com/user-attachments/assets/c74ec1b3-5eeb-4633-b303-a81b78d5bffc" />
+
+# Action 1: Download GTFS static data
+
+You can use this Action to automate updating the static data from your transit provider.
+
+This Action will erase any files with the same name in gtfs2 folder, download a new zip file, and extract and import the data.
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/54bd35d9-c9f5-4bae-bb79-5e7073bff4c7)
 
-Removed feed_info: in case you have errors related to feed_info.txt in the zip, this allows you to remove this from the zip file before it gets extracted to the database.
+The `Remove feed info` option is in case you have errors related to feed_info.txt in the zip file. This option allows you to remove this from the zip file before it gets imported into the database.
 
 #### 2a. Download gtfs realtime data, to reduce multiple downloads from the same source for different trips
 
