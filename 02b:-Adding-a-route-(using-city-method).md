@@ -15,5 +15,4 @@ Enter the names of the origin and destination, and give the route a name.
 
 > [!IMPORTANT]
 > It may be tricky to find the names for your stations. For example, if you use 'Amsterdam' as in above example, it would use all other stations with 'Amsterdam' in their name, the main station is called "Amsterdam Centraal". After you created your entity you should verify the actual stations in use by the created route, and redo this process if they are incorrect:
-
-![image](https://github.com/vingerha/gtfs2/assets/44190435/b5fb206d-d375-40aa-aea9-7bdd1936bb85)
+> ![image](https://github.com/vingerha/gtfs2/assets/44190435/b5fb206d-d375-40aa-aea9-7bdd1936bb85)
