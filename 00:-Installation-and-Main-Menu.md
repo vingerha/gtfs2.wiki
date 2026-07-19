@@ -27,10 +27,10 @@ In the HA menu click: `Settings` > `Devices & Services` > `Integrations`
 Search for GTFS:
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/d3be6161-5340-492c-98fb-ec8dbf61ac6e)
 
-When you click on GTFS, you will be prompted with the Main Menu:
+When you click on GTFS, you will be prompted with the `Main Menu`:
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/5665cf88-a009-4075-8668-fa1f8641d126)
 
 ## First setup
 
-When you first set up this HA integration, you begin by [adding a data source](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Static-GTFS-Data-Source). It's the `Setup a new data source` choice in the Main Menu.
+When you first set up this HA integration, you begin by [adding a data source](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Static-GTFS-Data-Source). It's the `Setup a new data source` choice in the `Main Menu`.
