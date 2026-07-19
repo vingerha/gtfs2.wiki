@@ -18,30 +18,32 @@ The `Remove feed info` option is in case you have errors related to the file `fe
 
 This Action downloads GTFS real-time data to a local file.
 
-You can use this Action to avoid making multiple downloads from the same real-time data source for different trips. For example: you have multiple routes set up from a single GTFS data source. To avoid GTFS2 calling externally for each route and collecting a larger set of data every minute multiple times, you can choose to download via a single call, and configure your routes to usethe locally-created real-time data file instead.
+You can use this Action to avoid making multiple downloads from the same real-time data source for different trips. For example: you have multiple routes set up from a single GTFS data source. To avoid GTFS2 calling externally for each route and collecting a larger set of data every minute multiple times, you can choose to download via a single call, and configure your routes to use the locally-created real-time data file instead.
 
 > [!NOTE]
 > This approach can apply to all GTFS real-time sources, e.g. TripUpdates, VehicleLocations, Alerts
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/7921fb97-d20b-4dfb-a14e-0334640b97d5)
 
-The file will receive a  .rt added to the name that was entered
+## Options 
 
-Note: for debugging purposes (last option), it can create a converted, human-readable file in your www/gtfs2 folder. This can help identify if your provider includes the details for your route/trip. This file will receive a _converted.txt added to the name that was entered
+> [!NOTE]
+> The file downloaded by this Action will have a `.rt` extension added to the name that was entered
 
-Field content for autorization via api-key's:
-- API key : usually a long string
-- API key name: depends on the service provider, known key-names are:
-  - Authorization , default value and covers key previsously labeled as **'api_key'**
-  - x_api_key
-  - apiKey
-  - ocp_apim_subscription_key
+*API key*: Usually a long, random-looking string that you got from your transit provider
+*API key name*: This depends on the service provider. Common API key names are:
+  - `Authorization`: The default value, and covers key previously labeled as `api_key`
+  - `x_api_key`
+  - `apiKey`
+  - `ocp_apim_subscription_key`
 
-You are free to type in any 'key name' that applies to your provider requirements.
+You are free to type in any key name that applies to your provider requirements.
 
-If your provider requires an authentication method with a (x_)api_key, you can apply this either in a 'header' or as part of the url 'query_string. Check with the provider which method applies
+If your provider requires an authentication method with a (x_)api_key, you can apply that either in an HTTP header or as part of the URL's query parameters. Check with the transit provider to know which method applies.
 
-#### 2b. Download SIRI gtfs realtime data
+*Debug output*: For convenience when debugging this Action, GTFS2 can create a human-readable file in your `www/gtfs2` folder. This can help identify if your provider includes the details for your route/trip. This debug file will have a `_converted.txt` added to the name that was entered.
+
+# Action 2b: Download SIRI GTFS real-time data
 
 This is in an experimental state. The few sources investigated so far are deviating considerably on structure and content. At the moment this only works for MTA / New York. 
 The configuration requires
