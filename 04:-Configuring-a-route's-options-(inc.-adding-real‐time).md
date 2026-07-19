@@ -33,8 +33,6 @@ It provides tripupdates, for a departure stop without the use of an api-key
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/f8fbc99b-5ceb-4098-81b1-9b8dcf655af0)
 
-
-
 > [!WARNING]
 > Alerts may prove to be flaky. It depends on your provider.
 
@@ -52,8 +50,9 @@ If your provider requires an authentication method with a (x_)api_key, you can a
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/eb937e6a-9819-4dca-b547-33a43609f7d7)
 
-Example for this entity, you will find additional attributes :
-```
+Example for this entity, you will find additional attributes:
+
+```yaml
 gtfs_updated_at: "2023-12-17T06:28:17.493348+00:00"
 origin_stop_alert: no info
 destination_stop_alert: no info
