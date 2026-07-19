@@ -1,15 +1,22 @@
-## Static data and relatime combined
+# Overview
 
-Using 'multiple entity row' card with pop-up (see further below)
+Once GTFS has been configured, Home Assistant has entities packed with public transit data that you can use to visualize that data.
+
+# Examples
+
+## Static data and real-time combined
+
+Using 'multiple entity row' card with pop-up:
 
 ![image](https://github.com/user-attachments/assets/8ab6f4b8-bf6b-494e-bb4c-2f1fca78fde7)
 
-and clicking on it would show details (this example is not synced on data)
+Clicking on the card would show details (though this example is not synced on data):
 
 <img width="565" height="318" alt="image" src="https://github.com/user-attachments/assets/4c5491be-82fa-4dbc-86ad-420524e585b2" />
 
+## The YAML
 
-```
+```yaml
 type: entities
 entities:
   - entity: sensor.653_mouans_sophia
@@ -107,38 +114,53 @@ card_mod:
       }  
 ```
 
-## Vehicle positions
+# Vehicle positions
 
-When vehcile positions have been added to the configuration, a geojson file is created in your www/gtfs2 folder
-You can create entities with position, using the [geojson integration](https://www.home-assistant.io/integrations/geo_json_events/), refering to that file
+When vehicle positions have been added to the GTFS2 configuration, a geojson file is created in your `www/gtfs2` folder. You can create HA entities with position, using the [geojson integration](https://www.home-assistant.io/integrations/geo_json_events/), by refering to the file in `www/gtfs2`.
 
-**important**: 
-- the file is in www ... for access by integrations like geojson this means you need to use 'local', e.g. http://ip:8123/local/gtfs2/filename.json
-- filename is **_case sensitive_**
+> [!IMPORTANT]
+> The geojson file is in `www` for access by integrations like geojson. This means you need to use '/local', e.g. http://Your-HA-IP:8123/local/gtfs2/filename.json
+
+> [!IMPORTANT]
+> The filename is **_case sensitive._**
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/f18d66e9-f9d7-4cb2-87b4-daae65de0476)
 
-Example geojson entity:
+## Example geojson entity
 
 ![image](https://github.com/user-attachments/assets/98b59af0-3aba-4785-80fa-d9302fb49bee)
-_Note: to make the entity unique, the name of the entity is a combination of the route 'B', the direction '(0)' and a crc32 of the trip_id (last 3 digits only)_
 
-Then you can configure a Map card to show the positions of active vehicles along that route
+> [!NOTE]
+> To ensure that the HA entity is unique, the name of the entity is a combination of:
+> The route 'B'
+> The direction '(0)'
+> The last three digits of a crc32 of the trip_id
+
+Once you have the geojson entity configured, you can configure a Map card to show the positions of active vehicles along that route:
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/a326f032-7b0a-4843-a065-7c1daae7c071)
 
-_Note: geojson currently only updates each 5 minutes and can be refreshed by a service call on geo_json_
+> [!NOTE]
+> The geojson integration currently only updates every 5 minutes, but can be refreshed by a call to a geojson Action.
 
-**Additional improvements can be achieved by customizing the entities.**
+# Additional customizations
 
-1. use customize_glob to use a different entity_picture, in this case a svg of a bus
+## Customizing the entity_picture for a vehicle
+
+Use `customize_glob` to display a different entity_picture, in this case a svg of a bus:
+
 ![image](https://github.com/user-attachments/assets/ce9e3352-5ce7-44a0-be27-5ef734fc5180)
 
-_Note: svg are not supplied with this integration_
+> [!NOTE]
+> SVG images are not supplied by GTFS2
 
-2. Tweak the card to make full use of the SVG, i.e. remove the circle, the background 
+Tweak the card to make full use of the SVG, i.e. to remove the circle, the background:
+
 ![image](https://github.com/user-attachments/assets/05ebd562-d72a-4bd2-b498-16da020bc85c)
-```
+
+## The YAML
+
+```yaml
 type: custom:auto-entities
 filter:
   include:
@@ -171,14 +193,13 @@ card:
                 }
 ```
 
-
-## Local stops and departures
+# Local stops and departures
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/f5cd1a3d-2f24-4832-adaa-fb576e0216f1)
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/cdfe4f05-9653-4764-b91b-5949f33fc93a)
 
-```
+```yaml
 type: custom:auto-entities
 filter:
   include:
@@ -218,13 +239,15 @@ card:
         max-height: 500px;
       }
 ```
-## Local stops and departures: filtering certain routes
 
-Note: I cannot get this to work with flex-table-card
+## Filtering certain routes
+
+> [!NOTE}
+> I have not been able to get this to work with flex-table-card
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/7eee8900-e90a-4cdd-bc84-7279e0b2c425)
 
-```
+```yaml
 type: vertical-stack
 cards:
   - type: entities
@@ -292,28 +315,29 @@ cards:
           }
 ```
 
-## Local stops: travelling solution
+# Local stops: travelling solution
 
-I tied the local-stop sensor to my 'person.abc' entity (contains the lat/lon of my phone). When I move around I click two buttons to see what is near me:
-* Location update (just in case it is not fast in updating my person/position, e.g. with my iPhone it is slow)
-* Local stops update: this updates every entity with local stops tied to my name, I have this setup for France, Switzerland and Netherlands. The map nicely follows me around and adds the stops
+In this exmaple, I tied the dynamic route sensor to my `person.abc` entity, which contains the lat/lon of my phone. When I move around I click two buttons to see what is near me:
 
-Note: one can of course also automate this but as I am not that mobile, nor do I need it all day long, the button-update suffices for me
+1. **Location update**: This causes HA to updat the lat/lon of my `person.abc` entity, in case it is not fast in updating my person/position (i.e. with my iPhone it is slow).
+2. **Local stops update**: This causes HA to update every entity with local stops tied to my name. I have this setup for France, Switzerland, and Netherlands. The map nicely follows me around and adds the stops.
+
+> [!NOTE]
+> You can also automate those actions, but since I am not that mobile, nor do I need it all day long, the button-update suffices for me.
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/145a68ed-611b-4d02-8d64-a44cd15cd5bf)
 
-## Route: show entity of a route with pop-up containing next departures
+# Show entity of a route with a pop-up of next departures
 
-Goal is to use entities card and be able to click on a single entry, showing the next known departures.
+Use an entities card and be able to click on a single entry, showing the next known departures.
 
-**Important:** Requires install of browser-mod (HACS)
+> [!IMPORTANT] This requires the [browser_mod integration](https://github.com/thomasloven/hass-browser_mod) be installed in your HA
 
 ![image](https://github.com/user-attachments/assets/d23c9396-c7ac-480d-b483-d83fbf40054a)
 
-Change YOURSENSOR to whatever your entity is called
+Change YOURSENSOR to whatever your entity is called.
 
-```
-
+```yaml
 type: entities
 entities:
   - entity: YOURSENSOR
