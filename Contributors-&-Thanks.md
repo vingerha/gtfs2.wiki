@@ -3,4 +3,5 @@ Special thanks goes out to:
 - @mxbssn for initiating, bringing ideas, helping with testing.
 - @Pulpyyyy for persistent testing, ideas.
 - @mark1foley for his GTFS real-time HA integration which was enhanced with its inclusion in GTFS2
+- @mordyovits for improving the documentation
 - @??? the original developer of gtfs core
