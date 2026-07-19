@@ -331,7 +331,8 @@ In this exmaple, I tied the dynamic route sensor to my `person.abc` entity, whic
 
 Use an entities card and be able to click on a single entry, showing the next known departures.
 
-> [!IMPORTANT] This requires the [browser_mod integration](https://github.com/thomasloven/hass-browser_mod) be installed in your HA
+> [!IMPORTANT]
+> This requires the [browser_mod integration](https://github.com/thomasloven/hass-browser_mod) be installed in your HA
 
 ![image](https://github.com/user-attachments/assets/d23c9396-c7ac-480d-b483-d83fbf40054a)
 
