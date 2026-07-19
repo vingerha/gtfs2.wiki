@@ -64,7 +64,7 @@ If you have another SIRI source, please [raise a feature request](https://github
 
 This Action updates the available departures for a dynamically-configured route (i.e. linked to a location-changing person). 
 
-[!TIP]
+> [!TIP]
 > Don't trigger this action via automation with high frequency, as this is usually not required. I recommend that you base such automations on when the tracked' person's lat/lon is 'stable' for a while. Keep in mind that instead of timed automation, you can also call this Action on-demand via a Button.
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/ce0137c6-6409-40c9-abc1-b62d254e9864)
