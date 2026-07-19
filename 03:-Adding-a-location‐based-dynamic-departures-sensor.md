@@ -1,20 +1,23 @@
 # Overview
 
-GTFS2 allows you to create an HA sensor entity that dynamically shows transit departures in your vicinity, adapting available departures as you move around. The purpose is to help you find transport based on your geographical position.
+GTFS2 allows you to create an HA sensor entity that dynamically shows transit departures in your vicinity, dynamically updating available departures as you move around. The purpose is to help you find transport based on your geographical position.
 
 ## Requirements
 
-To use this feature, you must have your Home Assistant configured with a entity that has positional data (i.e. latitude, longitude). That entity can be a Person (person.xyz) or a Zone (zone.xyz). A Person with positional data is usually acquired though a mobile phone and [the HA companion app](https://companion.home-assistant.io/), but other methods exist.
+To use this feature, you must have your Home Assistant configured with a entity that has positional data (i.e. latitude, longitude). That entity can be a Person (e.g. `person.xyz`) or a Zone (e.g. `zone.xyz`). A Person with positional data is usually acquired though a mobile phone and [the HA companion app](https://companion.home-assistant.io/), but other methods exist.
 
 ## Search radius
 
-The default radius searched is 300m. You can configure the search radius to shrink or grow the area searched. **Note:** For performance impact prevention, there is a limit of 15 stops returned in the searched range. If you bump into this limit then you should reduce the radius.
+The default radius searched is 300m. You can configure the search radius to shrink or grow the area searched.
 
-# Creating the dynmic sensor
+> [!NOTE]
+> For performance impact prevention, there is a limit of 15 stops returned in the searched range. If you bump into this limit then you should reduce the radius.
+
+# Creating the dynamic sensor
 
 ## Select "Scheduled departure on stops in your vicinity"
 
-In the Main Menu:
+In the `Main Menu`:
 
 <img width="544" height="344" alt="main menu" src="https://github.com/user-attachments/assets/9cea8d4c-2974-46f5-a7d8-a86f3480a98d" />
 
@@ -26,13 +29,15 @@ In the Main Menu:
 2. Select a positional entity. The dropdown will only offer entities of type 'person' or 'zone'
 3. Choose a name for the sensor. It's good practice to choose a name that combines entity and source (e.g. `Foo Nederland` in the screenshot), especially when you are using multiple sources or when multiple people use the same source.
 
-**Note:** These sensors can only collect data from stops existing in the chosen source. If your area is served by multiple providers, each with their own GTFS data source, then you need to add a sensor for each one of them.
+> [!NOTE]
+> These sensors can only collect data from stops existing in the chosen source. If your area is served by multiple providers, each with their own GTFS data source, then you need to add a sensor for each one of them.
 
 ## Success
 
 The sensor is created.
 
-**Note:** Depending on where the person or zone is located at the time your are setting this sensor up, the number of stops shown with future departures could very well be 0.
+> [!NOTE]
+> Depending on where the person or zone is located at the time your are setting this sensor up, the number of stops shown with future departures could very well be 0.
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/815cd9f1-4304-4efa-828c-ed4fd3d5c933)
 
@@ -42,9 +47,7 @@ It will create sensors per stop containing the next departures, for example:
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/b24c146a-27f7-4446-91b0-f36e1141ad67)
 
-
 ##  Local stop fields explained
-
 
 | **Field** | **Description** |
 |-------|-------------|
