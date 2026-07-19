@@ -69,7 +69,7 @@ longitude: ""
 
 If real-time vehicle position data has been added to the options, they will need to be [setup as a geojson sensor](https://github.com/vingerha/gtfs2/wiki/06:-Visualizing-the-data#vehicle-positions).
 
-## Configuration for acquiring real-time data, format SIRI
+# Configuration for acquiring real-time data, format SIRI
 
 In almost all (known) cases, providers supply real-time data in the `protobuf` format. However, some may offer only SIRI structure (e.g. MTA New-York, SAE Strasbourg). Sadly also here there are deviations on the data-structure, data-labeling and data-content.
 
@@ -80,22 +80,25 @@ In almost all (known) cases, providers supply real-time data in the `protobuf` f
 - Strasbourg can be made working but (!) they only provide the API token via email requests. It is assumed that this is only for dev purposes.
 - If you have another source for SIRI real-time data, please [enter a feature request](https://github.com/vingerha/gtfs2/issues).
 
-## Configuration for local stop departures
-After you have properly configured sensors to acquire departure times of local stops, you can further fine-tune this
+# Configuration for local stop departures
+
+After you have properly configured sensors to acquire departure times of local stops, you can further fine-tune this:
 
 ![image](https://github.com/user-attachments/assets/54638e22-ee6a-4f39-a023-8f2360212532)
 
-* Refresh interval (default: 15min): decrease if you use a 'person' and are frequent on the move and need (!) this new insight. Carefully choose this as it will have an effect on performance.
-* Radius (default 200m): the integration will try to find stop within an approximate (!) radius around the location of the configured 'person' or 'zone'*
-* Departure in future (default 30min): the departures in the future from the moment of refresh, i.e. at the moment of refresh it will by default only select departures 30minutes in the future.
-* offset: this allows to skip certain departures if they are not within reach. Example: if you need 10 minutes to get to the stop then you may not interested in early departures as these are not feasible
-* change the limit of local-stops, when setting up a radius in a densely services area, you may want to allow or prevent more stops being added. Too many stops can lead to performance issues but there is no reference as to when this occurs, use are your own risk, default 15
-* Configure real-time, here you can use a URL to the trip data to show realtime data with your individual trips 
+* **Refresh interval**: Default is 15min. Decrease this interval if you use a 'person' and are frequent on the move and need this new insight. Carefully adjust this setting, as it will have an effect on performance.
+* **Radius**: Default is 200m. GTFS2 will try to find stop within an approximate (!) radius around the location of the configured `person` or `zone`.
+* **Departure in future**: Default is 30min. The departures in the future from the moment of refresh, i.e. at the moment of refresh it will by default only select departures 30minutes in the future.
+* **Offset**: This allows to skip certain departures if they are not within reach. For example: if you need 10 minutes to get to the stop then you may not interested in departures that are upcoming in less than 10 minutes, as these are not feasible to reach.
+* **Limit of local-stops**: Default is 15. When setting up a radius in a densely serviced area, you may want to allow or prevent more stops being added to the sensor. Too many stops can lead to performance issues, but there is no reference as to when this occurs, use are your own risk
+* **Configure real-time**: You can use a URL to the trip data to show real-time data with your individual trips.
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/de7117f4-876b-44e9-b8f0-9363e5083753)
 
-In this case, the data for real-time trip updates refers to a local file (www/gtfs2) which is downloaded using a [service call](https://github.com/vingerha/gtfs2/wiki/4.-Service-call)
+In this case, the data for real-time trip updates refers to a local file (www/gtfs2) which is downloaded using an [Action](https://github.com/vingerha/gtfs2/wiki/05:-Available-HA-Actions)
 
-*Although entities of type 'zone' have a radius, this is not (yet) taken into account, this to avoid that a large zone triggers a massive set of data to be collected
+> [!NOTE]
+> Although entities of type 'zone' have a radius, this is not (yet) taken into account. This is to avoid a large zone triggering a massive set of data to be collected.
 
-Tip: depending on the frequency of transport around you, select a proper combination of refresh interval and departure in the future. i.e. with a low frequency of vehicles departing, the refresh interval does not have to be short but you can then select a larger value for departures in the future. 
+> [!TIP]
+> Depending on the frequency of transport around you, select a proper combination of refresh interval and departure in the future. In other words, with a low frequency of vehicles departing, the refresh interval does not have to be short but you can then select a larger value for departures in the future. 
