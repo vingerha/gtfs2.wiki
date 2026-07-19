@@ -10,7 +10,7 @@ The supported way to install the GTFS2 integration is via [Home Assistant Commun
 
 **Note:** This is the preferred and easiest option.
 
-Log into your Home Assistant web interface, and click on the HACS option in the left menu. In the HACS search bar enter "GTFS2". You should see "GTFS2 for HomeAssistant" listed. Click "Download" and follow the instructions. You will need to restart Home Assistant.
+Log into your Home Assistant web interface, and click on the HACS option in the left menu. In the HACS search bar enter "GTFS2". You should see "GTFS2 for HomeAssistant" listed. Click `Download` and follow the instructions. You will need to restart Home Assistant.
 
 ## Option 2: Click the big link
 
@@ -33,4 +33,4 @@ When you click on GTFS, you will be prompted with the Main Menu:
 
 ## First setup
 
-When you first set up this HA integration, you begin by [adding a data source](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Static-GTFS-Data-Source). It's the "Setup a new data source" choice in the Main Menu.
+When you first set up this HA integration, you begin by [adding a data source](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Static-GTFS-Data-Source). It's the `Setup a new data source` choice in the Main Menu.
