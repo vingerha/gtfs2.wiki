@@ -1,4 +1,6 @@
-[!NOTE]
+# This Changelog is stale
+
+> [!NOTE]
 > For more up-to-date info on released versions, see the [Releases](https://github.com/vingerha/gtfs2/releases) page.
 
 ***
