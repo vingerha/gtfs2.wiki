@@ -4,7 +4,7 @@ The GTFS2 integration depends heavily on the static GTFS data from transit provi
 
 # Set up a new GTFS static datasource
 
-From the Main Menu, select `Setup a new datasource`. You will be presented with this dialog:
+From the `Main Menu`, select `Setup a new datasource`. You will be presented with this dialog:
 
 <img width="554" height="877" alt="add-static-datasource" src="https://github.com/user-attachments/assets/3a801a7b-1fd6-4901-be03-bf7e6c968255" />
 
@@ -48,4 +48,4 @@ Wait a while for the import to complete. Then you can use the imported static da
 
 # Adding a route
 
-After you've completed the import of static data, you can use the Main Menu to [add a route](https://github.com/vingerha/gtfs2/wiki/02:-Adding-a-route).
+After you've completed the import of static data, you can use the `Main Menu` to [add a route](https://github.com/vingerha/gtfs2/wiki/02:-Adding-a-route).
