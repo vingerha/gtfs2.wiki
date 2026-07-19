@@ -12,13 +12,16 @@ This Action will erase any files with the same name in gtfs2 folder, download a 
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/54bd35d9-c9f5-4bae-bb79-5e7073bff4c7)
 
-The `Remove feed info` option is in case you have errors related to feed_info.txt in the zip file. This option allows you to remove this from the zip file before it gets imported into the database.
+The `Remove feed info` option is in case you have errors related to the file `feed_info.txt` in the zip file. This option allows you to remove this from the zip file before it gets imported into the database.
 
-#### 2a. Download gtfs realtime data, to reduce multiple downloads from the same source for different trips
+# Action 2a. Download GTFS real-time data
 
-Example: you have multiple routes setup from source xyx (e.g. Netherlands, Germany, Switzerland - wide), to avoid calling externally for each one of them and collect a large(r) set of data evry minute multiple times, you can choose to download via a single call and point your routes to the local file instead.
+This Action downloads GTFS real-time data to a local file.
 
-Note: this approach could apply to all realtime sources, TripUpdates, VehicleLocations, Alerts
+You can use this Action to avoid making multiple downloads from the same real-time data source for different trips. For example: you have multiple routes set up from a single GTFS data source. To avoid GTFS2 calling externally for each route and collecting a larger set of data every minute multiple times, you can choose to download via a single call, and configure your routes to usethe locally-created real-time data file instead.
+
+> [!NOTE]
+> This approach can apply to all GTFS real-time sources, e.g. TripUpdates, VehicleLocations, Alerts
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/7921fb97-d20b-4dfb-a14e-0334640b97d5)
 
