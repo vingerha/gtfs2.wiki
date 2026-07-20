@@ -21,7 +21,7 @@ This project combines and improves on the work of others, and verifies functiona
 ## GTFS real-time features
 * Supports adding GTFS real-time sources via a URL.
 * Supports using GTFS real-time vehicle location. You can track a vehicle (train, bus, etc.) on a dashboard map card.
-* Supports adding GTFS realtime service alerts via a URL.
+* Supports adding GTFS real-time service alerts via a URL.
 * Creates a service to add/update GTFS real-time locally, e.g. to reduce multiple calls for the same data externally
 
 # Screenshots
@@ -35,7 +35,8 @@ Useful sites for finding GTFS data sources:
 - [Busmaps (aka GTFS.pro)](https://busmaps.com/en/france). Busmaps also has 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking. Busmaps seems to have become more commercial, and removed the visibility to the GTFS files. Use the provided link and change the country to yours. That works...for now.
 - [Mobility Database](https://mobilitydatabase.org/)
 
-**Note:** There are often multiple GTFS data sources that cover the same transport provider or geographical area. The background for that is unclear but there are known issues between them as inconsistent data, lack of updates, etc. Always verify the individual data sources, as quite a few of them have proven to be incomplete or incorrect. This is not the responsibility of the above sites, but I found busmaps/gtfs.pro provides better data.
+> [!NOTE]
+> There are often multiple GTFS data sources that cover the same transport provider or geographical area. The background for that is unclear but there are known issues between them as inconsistent data, lack of updates, etc. Always verify the individual data sources, as quite a few of them have proven to be incomplete or incorrect. This is not the responsibility of the above sites, but I found busmaps/gtfs.pro provides better data.
 
 ## Sources working/tested with GTFS2
 
@@ -106,7 +107,7 @@ These lists are non-exhaustive. Links may change over time, so please open an is
 
 # Challenges
 
-- Some providers claim to offer GTFS realtime data, but are not in the `protobuf` GTFS format expected by this HA integration. Known examples of this are Brussels, San Francisco Bay, Krakow. It will not be possible to build individual solutions for these deviating providers.
+- Some providers claim to offer GTFS real-time data, but are not in the `protobuf` GTFS format. GTFS2 relies on the pygtfs library, which only supports the `protobuf` format for real-time data. Known examples of this are Brussels, San Francisco Bay, Krakow. It will not be possible to build individual solutions for these deviating providers.
 - Some GTFS data sources have multiple `stop_id` values for the same stop, depending on vehicle (i.e. Type) or even line (CH, NL). That means you might have to configure multiple times.
 - GTFS real-time data may be provided along a route/trip,  but not all stops are always covered.
 
