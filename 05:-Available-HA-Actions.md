@@ -65,7 +65,7 @@ If you have another SIRI source, please [raise a feature request](https://github
 This Action updates the available departures for a dynamically-configured route (i.e. linked to a location-changing person). 
 
 > [!TIP]
-> Don't trigger this action via automation with high frequency, as this is usually not required. I recommend that you base such automations on when the tracked' person's lat/lon is 'stable' for a while. Keep in mind that instead of timed automation, you can also call this Action on-demand via a Button.
+> Don't trigger this Action via automation with high frequency, as this is usually not required. I recommend that you base such automations on when the tracked' person's lat/lon is 'stable' for a while. Keep in mind that instead of timed automation, you can also call this Action on-demand via a Button.
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/ce0137c6-6409-40c9-abc1-b62d254e9864)
 
@@ -88,7 +88,7 @@ By optionally providing a time, the Action will only return departures that are 
 # Action 5: Query stops for your upcoming trips
 
 If you are at a stop that serves multiple transport vehicles, it may be interesting to know which trip serves what stops.
-This action allows you to query that information. 
+This Action allows you to query that information. 
 
 > [!NOTE]
 > This Action is in early development. For improvements, please [raise a request](https://github.com/vingerha/gtfs2/issues)
