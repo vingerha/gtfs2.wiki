@@ -71,9 +71,11 @@ If real-time vehicle position data has been added to the options, they will need
 
 # Configuration for acquiring real-time data, format SIRI
 
+> [!WARNING]
+> **Status 2025-02-28**: Initial implementation, unclear if this can be made near-generic and supported towards the future.
+
 In almost all (known) cases, providers supply real-time data in the `protobuf` format. However, some may offer only SIRI structure (e.g. MTA New-York, SAE Strasbourg). Sadly also here there are deviations on the data-structure, data-labeling and data-content.
 
-**Status 2025-02-28**: Initial implementation, unclear if this can be made near-generic and supported towards the future.
 - Covering MTA (tested) and possibly others if they use the same structure.
 - Applies only to start/end setup, as SIRI requires the stop as input. TBD if this can be extended the local-stops setup.
 - Real-time data has to be acquired as a file through [the related SIRI Action](https://github.com/vingerha/gtfs2/wiki/05:-Available-HA-Actions#action-2b-download-siri-gtfs-real-time-data), and the URL to the file used as a link in the config of the entity.
