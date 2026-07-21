@@ -32,7 +32,7 @@ This project combines and improves on the work of others, and verifies functiona
 # Sources of GTFS feed data
 
 Useful sites for finding GTFS data sources:
-- [Busmaps (aka GTFS.pro)](https://busmaps.com/en/france). Busmaps also has 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking. Busmaps seems to have become more commercial, and removed the visibility to the GTFS files. Use the provided link and change the country to yours. That works...for now.
+- [Busmaps (aka GTFS.pro)](https://busmaps.com/en/france). Busmaps also has 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking. Busmaps seems to have become more commercial and visibility to the GTFS files is less transparent, one needs to search more than before. Use the provided link and change the country to yours. That works...for now.
 - [Mobility Database](https://mobilitydatabase.org/)
 
 > [!NOTE]
