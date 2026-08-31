@@ -128,7 +128,7 @@ When vehicle positions have been added to the GTFS2 configuration, a geojson fil
 
 ## Example geojson entity
 
-![image](https://github.com/user-attachments/assets/98b59af0-3aba-4785-80fa-d9302fb49bee)
+<img width="1593" height="544" alt="image" src="https://github.com/user-attachments/assets/70cab654-4b6a-4d46-a7b4-9f557344fbc9" />
 
 > [!NOTE]
 > To ensure that the HA entity is unique, the name of the entity is a combination of:
