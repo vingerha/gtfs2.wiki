@@ -132,9 +132,9 @@ When vehicle positions have been added to the GTFS2 configuration, a geojson fil
 
 > [!NOTE]
 > To ensure that the HA entity is unique, the name of the entity is a combination of:
-> The route 'B'
+> The route, in this case 'B'
 > The direction '(0)'
-> The last three digits of a crc32 of the trip_id
+> The last charactes are the vehicle_id as provided by the RT feed. In case thhis is is missing, it contains three digits of a crc32 of the trip_id
 
 Once you have the geojson entity configured, you can configure a Map card to show the positions of active vehicles along that route:
 
