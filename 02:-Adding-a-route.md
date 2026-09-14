@@ -1,14 +1,15 @@
 # Overview
 
-In [step 1](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Static-GTFS-Data-Source) you imported the static GTFS data source. Now you can add your routes. A route is an origin station stop and a destination station stop on a transit line, e.g. "from `Grand Central` to `Stamford` on the `Hudson Line`".
+In [step 1](https://github.com/vingerha/gtfs2/wiki/01:-Initial-Setup-of-the-Static-GTFS-Data-Source) you imported the static GTFS data source. Now you can add your routes. A route is an origin station stop and a destination station stop on a transit line, e.g. "from `Cannes Gare` to `Mouans-Sartoux` on the `Palmbus B` line".
 
-GTFS2 helps you define routes by letting you pick station stops from the GTFS data you imported, rather than manually entering their sometimes incrutable IDs. However, this depends on the GTFS data providers: some try to be complete and clear, while others may provide only abbreviations.
+GTFS2 helps you define routes by letting you pick station stops from the GTFS data you imported, rather than manually entering their sometimes complex IDs. However, this depends on the GTFS data providers: some try to be complete and clear, while others may provide only abbreviations.
 
 > [!IMPORTANT]
-> Even though you specify a specific bus/tram/metro line when you configure a route, GTFS2 will **only use the origin and destination station stops** when making decision based on the route. The line selection in configuring a route is only an aid help you find the stops. By only using a route's origin and destination stations stops, GTFS2 can identify other means of public transport that serve the same origin station stop and destination station stop. 
+> Even though you specify a specific bus/tram/metro line when you configure a route, GTFS2 will **only use the origin and destination station stops** when making decision based on the route. The line selection in configuring a route is only an aid help you find the stops. By only using a route's origin and destination stations stops, GTFS2 can identify other means of public transport that serve the same origin station stop and destination station stop.
+> When the origin and destination stop combination is served by multiple lines, then these will also be shown in the entity. Ex. in large city centres. 
 
 > [!NOTE]
-> The first time you add route from an imported GTFS data source GTFS2 will add indexes to the database. This may take some time, but it's a one-time process. Adding other routes from the data source routes will be faster.
+> The first time you add route from an imported GTFS data source GTFS2 will add indexes to the database. This may take a bit of time (usually <10s), but it's a one-time process. Adding other routes from the data source routes will be faster.
 
 # Add a route
 
