@@ -14,22 +14,28 @@ GTFS2 helps you define routes by letting you pick station stops from the GTFS da
 
 From the Main Menu, click "Create schedule on start/end stops":
 
-<img width="544" height="344" alt="main menu" src="https://github.com/user-attachments/assets/16294c91-b429-41de-8821-9111482677b0" />
+<img width="581" height="363" alt="image" src="https://github.com/user-attachments/assets/01f14865-cdf3-4a01-a634-368c010e5f90" />
 
 # Select a data source
 
-Choose which imported GTFS data source you will using to create the route:
+Choose which imported GTFS data source you will using to create the route, in this example 'Palmbus'
 
-<img width="541" height="287" alt="select source" src="https://github.com/user-attachments/assets/c6e8ba78-0ef8-49b5-bedf-f47f43f3d3ef" />
+<img width="567" height="561" alt="image" src="https://github.com/user-attachments/assets/c0a01df4-b51b-4eeb-a3ff-27058370d277" />
 
 > [!NOTE]
 > Don't try to proceed until the GTFS data source was fully imported. While the data is being imported the source will become visible for selection but it will not allow you to continue.
 
+# Choose a servuce provider
+
+Certain feeds combine multiple transport providers, by selecting the one you need, this will reduce the options for the actual route in the next screen and make that easier to select, in this case 'All' is selected.
+
+<img width="584" height="412" alt="image" src="https://github.com/user-attachments/assets/b9b5bdb4-197f-464b-8162-17dd95bd524d" />
+
 # Choose a stop selection method
 
-<img width="540" height="332" alt="choose stop selection method" src="https://github.com/user-attachments/assets/f3b6515a-dde8-4946-afbb-66f39e0dd9f8" />
-
 There are two methods for selecting the origin and destination of the route you are configuring.
+
+<img width="583" height="354" alt="image" src="https://github.com/user-attachments/assets/75f7835c-2c8f-4bfe-b105-e44c876839cc" />
 
 Why are there two methods for selecting a route's stops? Mostly because of how trains are represented in GTFS data. A single train station often show up as multiple stops. in those cases, you would have to pick both the origin and destination stop correctly from all the stops of that single station. Picking the wrong stop within the train station would not work. That is a tedious and error-prone activity. So there's a second selection method where you enter 'city' as a start and end, and all stops will be queried by GTFS. For more info, see [the page on setting up a route using city names](https://github.com/vingerha/gtfs2/wiki/02b:-Adding-a-route-(using-city-method)).
 
@@ -43,26 +49,33 @@ The second option is "Trains only, between manually entered cities". With this m
 
 # Using the "Choose by station stops" method
 
-## Choose a line and a direction
+## Choose a line
 
-<img width="542" height="410" alt="line name and outbound" src="https://github.com/user-attachments/assets/a758e423-0f79-4428-b737-ea2f2bf19c35" />
+<img width="587" height="589" alt="image" src="https://github.com/user-attachments/assets/8e25d29b-67d4-4e8d-9e5d-65ec5d6ace2b" />
 
-Choose a line from dropdown. The dropdown's available choices are populated from the lines defines in the GTFS data source. Then pick a Direction. Depending on the GTFS provider, Outbound or Return may not be in named line, so you may need to try both Outbound and Return.
+Choose a line from dropdown. The dropdown's available choices are populated from the lines defines in the GTFS data source. 
 
-> [!TIP]
-> The [GTFS specification](https://gtfs.org/documentation/schedule/reference/#tripstxt) does not define what the "direction" *really* means. There is only a 0 and 1 direction, and [the only requirement is consistency](https://gtfs.org/documentation/schedule/schedule-best-practices/#tripstxt) in what each mean for that provider.
+## Choose the origin stop
 
-## Choose the origin and destination stops
+Select the origin station stop from the dropdown. 
 
-<img width="537" height="490" alt="origin destination name" src="https://github.com/user-attachments/assets/c0005dc8-fd4a-4d53-879b-5d826484a37a" />
+<img width="582" height="286" alt="image" src="https://github.com/user-attachments/assets/e74ef7c4-58cf-4a8b-a14a-208f05111121" />
 
-Select the origin station stop and the destination station stop from their respective dropdowns. Then name the route something clear, and preferably short.
+## Select the direction in which you want to setup the entity
 
-You can check "Include tomorrow" if you want the create route entity to also include tomorrow's schedule.
+If the stop(area) serves transport in two directions then you can choose for which directoin you want to define the destination (next screen)
+
+<img width="581" height="354" alt="image" src="https://github.com/user-attachments/assets/4e3e4a55-4847-4023-bc05-2137100a8fc3" />
+
+## Choose the destination stop
+
+Select the destination station stop from the dropdown. The list of stops starts from the stop that you selected as start stop (above). Name the route something clear, and preferably short.
+
+<img width="584" height="424" alt="image" src="https://github.com/user-attachments/assets/51dca70e-a16d-4617-aa3c-ad955802b043" />
 
 ## Name the device and assign it to an area
 
-<img width="540" height="346" alt="name and assign" src="https://github.com/user-attachments/assets/bd1dafce-dd54-494d-aa23-915ce3785bf1" />
+<img width="584" height="374" alt="image" src="https://github.com/user-attachments/assets/6c049267-e15d-4570-82eb-5a49e20e3963" />
 
 You can choose the name of the device. You can also optionally assign the device to an area.
 
