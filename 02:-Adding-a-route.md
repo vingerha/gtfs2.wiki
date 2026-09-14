@@ -31,6 +31,9 @@ Certain gtfs feeds combine multiple transport providers. By selecting the one yo
 
 <img width="584" height="412" alt="image" src="https://github.com/user-attachments/assets/b9b5bdb4-197f-464b-8162-17dd95bd524d" />
 
+> [!NOTE]
+> If the feed has only 1 service provider then you will not see this screen
+
 # Choose a stop selection method
 
 There are two methods for selecting the origin and destination of the route you are configuring.
@@ -66,6 +69,9 @@ Select the origin station stop from the dropdown.
 If the stop(area) serves transport in two directions then you can choose for which directoin you want to define the destination (next screen)
 
 <img width="581" height="354" alt="image" src="https://github.com/user-attachments/assets/4e3e4a55-4847-4023-bc05-2137100a8fc3" />
+
+> [!NOTE]
+> If the stop only serves one directoin then you will not see this screen
 
 ## Choose the destination stop
 
