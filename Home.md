@@ -96,6 +96,7 @@ These lists are non-exhaustive. Links may change over time, so please open an is
 | Philadelhia (SEPTA) | City  | B, T, S | x | x| x | | [link](https://www3.septa.org/developer/gtfs_public.zip) and [RT](https://www3.septa.org/#/GTFS%20Data) |0.5 | zip file contains bus/subway and rail, needs manual intervention | 2024-12 |
 | Montreal (stm) | City  | B, S | x | x| x | | [link](http://www.stm.info/sites/default/files/gtfs/gtfs_stm.zip) and [RTrip](https://portail.developpeurs.stm.info/apihub/#/login) | 1 |  | 2025-01 |
 | Vancouver (translink) | City  | B, S | x | x| x | | [link](https://gtfs-static.translink.ca/gtfs/History/2025-01-17/google_transit.zip) and [RTrip](https://gtfsapi.translink.ca/v3/gtfsrealtime) |0.5 |  | 2025-01 |
+| Toronto (metrolinx) | City  | B, S | x | x| x | | |0.5 |  | 2025-01 |
 
 ### Oceania
 
