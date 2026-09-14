@@ -25,9 +25,9 @@ Choose which imported GTFS data source you will using to create the route, in th
 > [!NOTE]
 > Don't try to proceed until the GTFS data source was fully imported. While the data is being imported the source will become visible for selection but it will not allow you to continue.
 
-# Choose a servuce provider
+# Choose a service provider
 
-Certain feeds combine multiple transport providers, by selecting the one you need, this will reduce the options for the actual route in the next screen and make that easier to select, in this case 'All' is selected.
+Certain gtfs feeds combine multiple transport providers. By selecting the one you require, this can considerably reduce the options for selecting the actual route in the next screen, in this case '0: All' is selected.
 
 <img width="584" height="412" alt="image" src="https://github.com/user-attachments/assets/b9b5bdb4-197f-464b-8162-17dd95bd524d" />
 
