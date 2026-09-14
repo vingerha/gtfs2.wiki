@@ -52,16 +52,16 @@ These lists are non-exhaustive. Links may change over time, so please open an is
 
 | Provider | Geo-covering | Type | Static | RT Trip | RT Veh. Pos. | RT Alert | Link | Extraction time (in hours) | Comment | Tested |
 | --- | --- | --- | :---: |:---: | :---: | :---: |  --- | --- | --- | :---: |
-| Zou 06 | Region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)| 0.25 | | 2024-04 |
-| PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) | 0.5 | issue with feed_info.txt in zip, use the [Service call](https://github.com/vingerha/gtfs2/wiki/4.-Service-call) | 2024-04 |
+| Zou 06 | Region | B | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/lignes-des-reseaux-de-transport-zou-en-provence-alpes-cote-dazur/)| 0.25 | | 2026 |
+| PalmBus Cannes | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-gtfs-gtfs-rt-du-reseau-palmbus-cannes-pays-de-lerins) | 0.5 | issue with feed_info.txt in zip, use the [Service call](https://github.com/vingerha/gtfs2/wiki/4.-Service-call) | 2026 |
 | Metz | City | B | x | |  | | [link](https://transport.data.gouv.fr/datasets/fichiers-gtfs-eurometropole-de-metz) | 0.25 | | 2023-12 |
-| Orleans | City | B |  x | x | | | [link](https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-reseau-tao-orleans-metropole-1) | 0.25 | |2023-12 |
+| Orleans | City | B |  x | x | | | [link](https://transport.data.gouv.fr/datasets/gtfs-et-gtfs-rt-reseau-tao-orleans-metropole-1) | 0.25 | |2026 |
 | Bibus Brest | City | B | x | x | x | x | [link](https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-des-bus-et-tramways-circulant-sur-le-territoire-de-brest-metropole) | 0.1 | | 2023-12 |
 | Lille Ilevia | City | B, T, S | x | x |  |  | [link](https://transport.data.gouv.fr/datasets/localisation-des-arrets-ilevia-bus-metro-et-tram-gtfs-pictogrammes-du-reseau-ilevia) | 0.5 | | 2024-01 |
 | Lyon | City | B, T | x |  |  |  | [link](https://data.grandlyon.com/portail/fr/jeux-de-donnees/horaires-theoriques-reseau-transports-commun-lyonnais/telechargements) | 0.4 | requires user/pwd so manual download of zip, use lower-case for zip-name | 2024-04 |
 | Toulon | City | B | x |  |  |  | [link](https://transport.data.gouv.fr/datasets/reseau-de-transport-urbain-de-la-metropole-toulon-provence-mediterranee/?locale=en) | 0.05 | | 2024-02 |
-| Strassbourg | City | B, T | x | - |  |  | [link](https://transport.data.gouv.fr/datasets/donnees-theoriques-gtfs-et-temps-reel-siri-lite-du-reseau-cts) | 0.1 | RT only in SIRI format | 2025-02 |
-| TER France | Country | R | x | x | | | [link](https://transport.data.gouv.fr/datasets/horaires-des-lignes-ter-sncf) | 0.5 | | 2024-03 |
+| Strassbourg | City | B, T | x | - |  |  | [link](https://transport.data.gouv.fr/datasets/donnees-theoriques-gtfs-et-temps-reel-siri-lite-du-reseau-cts) | 0.1 | RT only in SIRI format | 2026 |
+| TER France | Country | R | x | x | | | [link](https://transport.data.gouv.fr/datasets/horaires-des-lignes-ter-sncf) | 0.5 | | 2026 |
 | Brussels | City | B | x | | | | [link](https://data.stib-mivb.be/pages/home/) | 0.25 | | 2023-12 |
 | TEC Wallonia | Region | B | x | | | | [link](https://opendata.tec-wl.be/Current%20GTFS/) | 1 | | 2024-02 |
 | Vilnius | City | B | x | | | | [link](https://www.transit.land/feeds/f-u99z-s%C4%AEsusisiekimopaslaugos) |0.5 | | 2023-12 |
@@ -69,7 +69,7 @@ These lists are non-exhaustive. Links may change over time, so please open an is
 | Sweden | Country | B | x | x | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-sweden/) | 1 | use API key in url to get zip | 2023-12 |
 | Skånetrafiken | Regional | B, T, R | x | ? | | | [link](https://www.trafiklab.se/api/trafiklab-apis/gtfs-regional/) | 0.2 | use API key in url to get zip | 2024-04 |
 | Finland | Country | B | x| x | | | [link](https://www.hsl.fi/en/hsl/open-data) | 2 | | 2023-12 |
-| Netherlands | Country | B, T, R, S  | x | x | x | x | [link](https://gtfs.ovapi.nl/nl/) | 2.5 | | 2024-01 |
+| Netherlands | Country | B, T, R, S  | x | x | x | x | [link](https://gtfs.ovapi.nl/nl/) | 2.5 | | 2026 |
 | Switzerland | Country | B, T, R |  x | x | | | [link](https://gtfs.geops.ch/) [GTFS_RT](https://opentransportdata.swiss/de/cookbook/gtfs-rt/)| 3 | | 2023-12 |
 | Hungary (Volan) | Country  | B | x | | | |  [link](https://www.volanbusz.hu/hu/menetrendek/gtfs) | 0.3 | | 2024-01 |
 | Budapest BKK | City  | B, T | x | x | x | x |  [link](https://opendata.bkk.hu/data-sources) | 0.75 | RT not confirmed (yet)| 2024-01 |
@@ -89,14 +89,14 @@ These lists are non-exhaustive. Links may change over time, so please open an is
 
 | Provider | Geo-covering | Type | Static | RT Trip | RT Veh. Pos. | RT Alert | Link | Extraction time (in hours) | Comment | Tested |
 | --- | --- | --- | :---: |:---: | :---: | :---: |  --- | --- | --- | :---: |
-| Washington WMATA | City  | B, T | x | x | ? | ? |  [link](https://developer.wmata.com/) | 0.6 | for static: append api_key to static url works, although it throws an error (ignore) | 2024-02 |
+| Washington WMATA | City  | B, T | x | x | ? | ? |  [link](https://developer.wmata.com/) | 0.6 | for static: append api_key to static url works, although it throws an error (ignore) | 2024 |
 | Spokane | City  | B, T | x | x |  x | x |  [link](https://gtfsbridge.spokanetransit.com/realtime/u/mrulrich) | 0.2 | | 2024-04 |
-| New York MTA | City  | B, T, R | x | x | - | ? |  [static](https://transitfeeds.com/p/mta) and [RT](https://api.mta.info/#/landing) | ? | tested for Long Island RR only | 2024-02 |
+| New York MTA | City  | B, T, R | x | x | - | ? |  [static](https://transitfeeds.com/p/mta) and [RT](https://api.mta.info/#/landing) | ? | tested for Long Island RR only | 2026 |
 | San Fransisco Bay | City  | B, T | x | | | | [link](https://www.bart.gov/schedules/developers/gtfs) |0.5 | | 2023-12 |
 | Philadelhia (SEPTA) | City  | B, T, S | x | x| x | | [link](https://www3.septa.org/developer/gtfs_public.zip) and [RT](https://www3.septa.org/#/GTFS%20Data) |0.5 | zip file contains bus/subway and rail, needs manual intervention | 2024-12 |
-| Montreal (stm) | City  | B, S | x | x| x | | [link](http://www.stm.info/sites/default/files/gtfs/gtfs_stm.zip) and [RTrip](https://portail.developpeurs.stm.info/apihub/#/login) | 1 |  | 2025-01 |
-| Vancouver (translink) | City  | B, S | x | x| x | | [link](https://gtfs-static.translink.ca/gtfs/History/2025-01-17/google_transit.zip) and [RTrip](https://gtfsapi.translink.ca/v3/gtfsrealtime) |0.5 |  | 2025-01 |
-| Toronto (metrolinx) | City  | B, S | x | x| x | | |0.5 |  | 2025-01 |
+| Montreal (stm) | City  | B, S | x | x| x | | [link](http://www.stm.info/sites/default/files/gtfs/gtfs_stm.zip) and [RTrip](https://portail.developpeurs.stm.info/apihub/#/login) | 1 |  | 2025 |
+| Vancouver (translink) | City  | B, S | x | x| x | | [link](https://gtfs-static.translink.ca/gtfs/History/2025-01-17/google_transit.zip) and [RTrip](https://gtfsapi.translink.ca/v3/gtfsrealtime) |0.5 |  | 2026 |
+| Toronto (metrolinx) | City  | B, S | x | x| x | | |0.5 |  | 2026 |
 
 ### Oceania
 
