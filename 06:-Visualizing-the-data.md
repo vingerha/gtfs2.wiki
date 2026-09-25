@@ -4,6 +4,10 @@ Once GTFS has been configured, Home Assistant has entities packed with public tr
 
 # Examples
 
+## Dedicated [GTFS2 Live Card by Pulpyyyy](https://github.com/Pulpyyyy/gtfs2-live-card)
+
+<img width="492" height="782" alt="image" src="https://github.com/user-attachments/assets/0d6f8b43-ba17-4337-9094-53d74ad8a4b3" />
+
 ## Static data and real-time combined
 
 Using 'multiple entity row' card with pop-up:
