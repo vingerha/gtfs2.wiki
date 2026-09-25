@@ -71,21 +71,21 @@ This Action updates the available departures for a dynamically-configured route 
 
 # Action 4: Query a route's scheduled departure- and arrival-times
 
-This Action queries a configured route's departures, covering today and tomorrow only.
+These Actions queries a configured route's next (max) 100 departures and arrivals, grouped by today and tomorrow only.
 
-The regular HA entity for a GTFS2 route only covers up to 10 future departures to avoid overflow of the attributes length. With this Action you can query all departures from today and tomorrow.
+The regular HA entity for a GTFS2 route only covers up to 10 future departures/arrivals to avoid overflow of the attributes length. With this Action you can query up to 100 values grouped by today and tomorrow.
 
-By optionally providing a time, the Action will only return departures that are past that time. This time cut-off applies to both today's and tomorrow's departures.
+By optionally providing a time, the Action will only return departures that are past that time. This time cut-off applies to both today's and tomorrow's departures/arrivals.
 
 > [!NOTE]
-> The Action's response will only include future departures, irrespective of the time entered.
+> The Action's response will only include future departures/arrivals, irrespective of the time entered.
 
 > [!NOTE]
 > The times in the Action response are in UTC.
 
 ![image](https://github.com/user-attachments/assets/dc29ec2a-67a6-4372-9bf7-1aac22c06638)
 
-<img width="1378" height="912" alt="image" src="https://github.com/user-attachments/assets/f6b6f4e6-077c-4b6b-89ca-d85907cc1e5b" />
+<img width="1424" height="811" alt="image" src="https://github.com/user-attachments/assets/edaae67d-60e1-4ae4-a307-7b06100529a6" />
 
 
 # Action 5: Query stops for your upcoming trips
