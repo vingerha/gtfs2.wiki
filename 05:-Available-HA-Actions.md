@@ -69,7 +69,7 @@ This Action updates the available departures for a dynamically-configured route 
 
 ![image](https://github.com/vingerha/gtfs2/assets/44190435/ce0137c6-6409-40c9-abc1-b62d254e9864)
 
-# Action 4: Query a route's departures
+# Action 4: Query a route's scheduled departure- and arrival-times
 
 This Action queries a configured route's departures, covering today and tomorrow only.
 
@@ -84,6 +84,9 @@ By optionally providing a time, the Action will only return departures that are 
 > The times in the Action response are in UTC.
 
 ![image](https://github.com/user-attachments/assets/dc29ec2a-67a6-4372-9bf7-1aac22c06638)
+
+<img width="1378" height="912" alt="image" src="https://github.com/user-attachments/assets/f6b6f4e6-077c-4b6b-89ca-d85907cc1e5b" />
+
 
 # Action 5: Query stops for your upcoming trips
 
