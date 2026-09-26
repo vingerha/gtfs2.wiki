@@ -84,6 +84,7 @@ These lists are non-exhaustive. Links may change over time, so please open an is
 | Austria ÖBB | Country | R | x | | | | [link](https://data.oebb.at/de/datensaetze) | 0.3 | | 2024-03 |
 | Rome | City | B,T | x | x | | | [link](https://romamobilita.it/it/tecnologie/open-data) | 1 | | 2025-02 |
 | Turin | City | B | x | x | | | [link](http://aperto.comune.torino.it/dataset/feed-gtfs-real-time-trasporti-gtt) | 1 | | 2024-12 |
+| Florence | City | B | x | x | | | [link](https://dati.toscana.it/dataset/rt-oraritb)| 1 | | 2026-09 |
 
 ### North America
 
